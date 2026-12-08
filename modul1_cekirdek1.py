@@ -1,6 +1,6 @@
 """
 MHRS Projesi - Modül 1: Veri Yönetimi ve Sentetik Veri Ekibi
-Çekirdek 1: Hasta ve randevu tablosunu (CSV / SQLite) üreten temel Python kodu.
+Çekirdek 1: Hasta, doktor ve randevu tablolarını (CSV / SQLite) üreten temel Python kodu.
 
 KVKK uyumlu: Gerçek kişi verisi kullanılmaz; ad-soyad ve telefon gibi doğrudan
 tanımlayıcılar tutulmaz. Hastalar yalnızca anonim kimliklerle (H00001, ...) temsil edilir.
@@ -14,56 +14,24 @@ import random
 import sqlite3
 from datetime import datetime, timedelta
 
-ILLER = [
-    "Adana", "Adıyaman", "Afyonkarahisar", "Ağrı", "Amasya", "Ankara", "Antalya",
-    "Artvin", "Aydın", "Balıkesir", "Bilecik", "Bingöl", "Bitlis", "Bolu",
-    "Burdur", "Bursa", "Çanakkale", "Çankırı", "Çorum", "Denizli", "Diyarbakır",
-    "Edirne", "Elazığ", "Erzincan", "Erzurum", "Eskişehir", "Gaziantep", "Giresun",
-    "Gümüşhane", "Hakkari", "Hatay", "Isparta", "Mersin", "İstanbul", "İzmir",
-    "Kars", "Kastamonu", "Kayseri", "Kırklareli", "Kırşehir", "Kocaeli", "Konya",
-    "Kütahya", "Malatya", "Manisa", "Kahramanmaraş", "Mardin", "Muğla", "Muş",
-    "Nevşehir", "Niğde", "Ordu", "Rize", "Sakarya", "Samsun", "Siirt", "Sinop",
-    "Sivas", "Tekirdağ", "Tokat", "Trabzon", "Tunceli", "Şanlıurfa", "Uşak",
-    "Van", "Yozgat", "Zonguldak", "Aksaray", "Bayburt", "Karaman", "Kırıkkale",
-    "Batman", "Şırnak", "Bartın", "Ardahan", "Iğdır", "Yalova", "Karabük",
-    "Kilis", "Osmaniye", "Düzce",
-]
-
-POLIKLINIKLER = {
-    "Dahiliye": ["Dr. Ahmet Yılmaz", "Dr. Elif Kaya"],
-    "Kardiyoloji": ["Dr. Mehmet Demir", "Dr. Zeynep Çelik"],
-    "Gastroenteroloji": ["Dr. Kemal Öztürk", "Dr. Seda Aksoy"],
-    "Göz Hastalıkları": ["Dr. Canan Aydın", "Dr. Burak Şahin"],
-    "Kulak Burun Boğaz": ["Dr. Selin Arslan", "Dr. Emre Koç"],
-    "Ortopedi": ["Dr. Hakan Yıldız", "Dr. Merve Özdemir"],
-    "Nöroloji": ["Dr. Tarık Güneş", "Dr. Deniz Polat"],
-    "Dermatoloji": ["Dr. İrem Kılıç", "Dr. Ozan Kurt"],
-    "Göğüs Hastalıkları": ["Dr. Murat Erdoğan", "Dr. Aslı Çetin"],
-    "Üroloji": ["Dr. Serkan Taş", "Dr. Cenk Acar"],
-    "Kadın Hastalıkları ve Doğum": ["Dr. Yasemin Doğan", "Dr. Pınar Bulut"],
-    "Psikiyatri": ["Dr. Barış Yüksel", "Dr. Meltem Eren"],
-}
-
-SAAT_DILIMLERI = [
-    ("Sabah", "09:00"),
-    ("Sabah", "09:30"),
-    ("Sabah", "10:30"),
-    ("Sabah", "11:30"),
-    ("Öğleden Sonra", "13:30"),
-    ("Öğleden Sonra", "14:30"),
-    ("Öğleden Sonra", "15:30"),
-    ("Öğleden Sonra", "16:30"),
-]
+from modul1_sabitler import (
+    DOKTORLAR,
+    ILLER,
+    IL_AGIRLIKLARI,
+    POLIKLINIK_DOKTORLARI,
+    POLIKLINIK_LISTESI,
+    SAAT_DILIMLERI,
+)
 
 SABAH_SAATLERI = [s for s in SAAT_DILIMLERI if s[0] == "Sabah"]
 OGLEDEN_SONRA_SAATLERI = [s for s in SAAT_DILIMLERI if s[0] == "Öğleden Sonra"]
 
 GECMIS_DURUMLAR = [
     ("Tamamlandı", "Onaylandı"),
+    ("Gelmedi", "Onaylandı"),
     ("İptal Edildi", "İptal - Hasta İsteği"),
     ("İptal Edildi", "İptal - 2 Saat Onay Süresi Doldu"),
 ]
-GECMIS_AGIRLIKLAR = [0.75, 0.15, 0.10]
 
 GELECEK_DURUMLAR = [
     ("Onaylandı", "Onaylandı"),
@@ -71,12 +39,20 @@ GELECEK_DURUMLAR = [
     ("İptal Edildi", "İptal - Hasta İsteği"),
     ("İptal Edildi", "İptal - 2 Saat Onay Süresi Doldu"),
 ]
-GELECEK_AGIRLIKLAR = [0.50, 0.30, 0.12, 0.08]
 
 HASTA_ALANLARI = ["hasta_id", "yas", "cinsiyet", "sehir", "tercih_zaman"]
+DOKTOR_ALANLARI = [
+    "doktor_id",
+    "doktor_adi",
+    "poliklinik",
+    "calisma_gunleri",
+    "baslangic_saati",
+    "bitis_saati",
+]
 RANDEVU_ALANLARI = [
     "randevu_id",
     "hasta_id",
+    "doktor_id",
     "poliklinik",
     "doktor",
     "randevu_tarihi",
@@ -88,13 +64,13 @@ RANDEVU_ALANLARI = [
 
 
 def hasta_uret(adet=1000, rng=None):
-    """KVKK uyumlu anonim hasta kayıtları üretir."""
+    """KVKK uyumlu, Türkiye il nüfus dağılımına göre ağırlıklı anonim hasta üretir."""
     rng = rng or random.Random(42)
     hastalar = []
     for i in range(1, adet + 1):
         yas = int(min(90, max(18, round(rng.gauss(47, 17)))))
         cinsiyet = rng.choice(["K", "E"])
-        sehir = rng.choice(ILLER)
+        sehir = rng.choices(ILLER, weights=IL_AGIRLIKLARI, k=1)[0]
         tercih_zaman = rng.choice(["Sabah", "Öğleden Sonra", "Farketmez"])
         hastalar.append(
             {
@@ -116,13 +92,29 @@ def _saat_sec(tercih_zaman, rng):
     return rng.choice(SAAT_DILIMLERI)
 
 
-def randevu_uret(hastalar, adet=2000, rng=None):
-    """Hafta içi günler için çakışmasız ve tutarlı sentetik randevular üretir."""
+def _hasta_egilimleri_olustur(hastalar, rng):
+    """Her hasta için demografiye dayalı içsel no-show eğilimi üretir."""
+    egilimler = {}
+    for h in hastalar:
+        egilim = rng.betavariate(1.6, 11)
+        yas = h["yas"]
+        if yas < 30:
+            egilim *= 1.5
+        elif yas >= 65:
+            egilim *= 0.7
+        if rng.random() < 0.06:
+            egilim = rng.uniform(0.45, 0.80)
+        egilimler[h["hasta_id"]] = min(0.85, max(0.02, egilim))
+    return egilimler
+
+
+def randevu_uret(hastalar, adet=2000, rng=None, referans_dt=None):
+    """Hafta içi günler için çakışmasız, doktor_id ilişkili ve no-show duyarlı randevular üretir."""
     rng = rng or random.Random(42)
     if adet <= 0 or not hastalar:
         return []
 
-    simdi = datetime.now()
+    simdi = referans_dt or datetime.now()
     bugun = simdi.date()
     baslangic = bugun - timedelta(days=15)
     musait_gunler = [
@@ -131,8 +123,9 @@ def randevu_uret(hastalar, adet=2000, rng=None):
         if (baslangic + timedelta(days=g)).weekday() < 5
     ]
 
-    tum_poliklinikler = list(POLIKLINIKLER.keys())
+    tum_poliklinikler = list(POLIKLINIK_LISTESI)
     erkek_poliklinikler = [p for p in tum_poliklinikler if p != "Kadın Hastalıkları ve Doğum"]
+    hasta_egilim = _hasta_egilimleri_olustur(hastalar, rng)
 
     dolu_doktor_slotlari = set()
     dolu_hasta_slotlari = set()
@@ -152,20 +145,35 @@ def randevu_uret(hastalar, adet=2000, rng=None):
         hasta = rng.choice(hastalar)
         uygun_poliklinikler = erkek_poliklinikler if hasta["cinsiyet"] == "E" else tum_poliklinikler
         poliklinik = rng.choice(uygun_poliklinikler)
-        doktor = rng.choice(POLIKLINIKLER[poliklinik])
+        doktor_bilgi = rng.choice(POLIKLINIK_DOKTORLARI[poliklinik])
 
         randevu_gunu = rng.choice(musait_gunler)
         randevu_tarihi = randevu_gunu.isoformat()
         zaman_dilimi, saat = _saat_sec(hasta["tercih_zaman"], rng)
 
+        egilim = hasta_egilim[hasta["hasta_id"]]
         randevu_dt = datetime.strptime(f"{randevu_tarihi} {saat}", "%Y-%m-%d %H:%M")
+
         if randevu_dt < simdi:
-            durum, onay_durumu = rng.choices(GECMIS_DURUMLAR, weights=GECMIS_AGIRLIKLAR, k=1)[0]
+            agirliklar = [
+                (1.0 - egilim) * 0.80,  # Tamamlandı
+                egilim,                  # Gelmedi
+                (1.0 - egilim) * 0.12,  # İptal - Hasta İsteği
+                (1.0 - egilim) * 0.08,  # İptal - 2 Saat Onay Süresi Doldu
+            ]
+            durum, onay_durumu = rng.choices(GECMIS_DURUMLAR, weights=agirliklar, k=1)[0]
         else:
-            durum, onay_durumu = rng.choices(GELECEK_DURUMLAR, weights=GELECEK_AGIRLIKLAR, k=1)[0]
+            iptal_ek = min(0.15, egilim * 0.18)
+            agirliklar = [
+                max(0.25, 0.50 - iptal_ek * 0.6),  # Onaylandı
+                max(0.15, 0.30 - iptal_ek * 0.4),  # Beklemede
+                0.12 + iptal_ek * 0.6,             # İptal - Hasta İsteği
+                0.08 + iptal_ek * 0.4,             # İptal - 2 Saat Onay Süresi Doldu
+            ]
+            durum, onay_durumu = rng.choices(GELECEK_DURUMLAR, weights=agirliklar, k=1)[0]
 
         if durum != "İptal Edildi":
-            doktor_slot = (doktor, randevu_tarihi, saat)
+            doktor_slot = (doktor_bilgi["doktor_id"], randevu_tarihi, saat)
             hasta_slot = (hasta["hasta_id"], randevu_tarihi, saat)
             if doktor_slot in dolu_doktor_slotlari or hasta_slot in dolu_hasta_slotlari:
                 continue
@@ -175,8 +183,9 @@ def randevu_uret(hastalar, adet=2000, rng=None):
         gecici_randevular.append(
             {
                 "hasta_id": hasta["hasta_id"],
+                "doktor_id": doktor_bilgi["doktor_id"],
                 "poliklinik": poliklinik,
-                "doktor": doktor,
+                "doktor": doktor_bilgi["doktor_adi"],
                 "randevu_tarihi": randevu_tarihi,
                 "saat": saat,
                 "zaman_dilimi": zaman_dilimi,
@@ -185,11 +194,8 @@ def randevu_uret(hastalar, adet=2000, rng=None):
             }
         )
 
-    gecici_randevular.sort(key=lambda r: (r["randevu_tarihi"], r["saat"]))
-    randevular = []
-    for i, r in enumerate(gecici_randevular, start=1):
-        randevular.append({"randevu_id": f"R{i:06d}", **r})
-    return randevular
+    gecici_randevular.sort(key=lambda r: (r["randevu_tarihi"], r["saat"], r["doktor_id"]))
+    return [{"randevu_id": f"R{i:06d}", **r} for i, r in enumerate(gecici_randevular, start=1)]
 
 
 def csv_kaydet(dosya_adi, satirlar, alanlar):
@@ -200,7 +206,7 @@ def csv_kaydet(dosya_adi, satirlar, alanlar):
             yazici.writerows(satirlar)
 
 
-def sqlite_kaydet(db_adi, hastalar, randevular):
+def sqlite_kaydet(db_adi, hastalar, doktorlar, randevular):
     conn = sqlite3.connect(db_adi)
     conn.execute("PRAGMA foreign_keys = ON")
     cur = conn.cursor()
@@ -210,6 +216,7 @@ def sqlite_kaydet(db_adi, hastalar, randevular):
     cur.execute("DROP TABLE IF EXISTS randevular")
     cur.execute("DROP TABLE IF EXISTS sikayetler")
     cur.execute("DROP TABLE IF EXISTS hasta_noshow_gecmisi")
+    cur.execute("DROP TABLE IF EXISTS doktorlar")
     cur.execute("DROP TABLE IF EXISTS hastalar")
 
     cur.execute(
@@ -226,9 +233,23 @@ def sqlite_kaydet(db_adi, hastalar, randevular):
 
     cur.execute(
         """
+        CREATE TABLE doktorlar (
+            doktor_id TEXT PRIMARY KEY,
+            doktor_adi TEXT NOT NULL,
+            poliklinik TEXT NOT NULL,
+            calisma_gunleri TEXT NOT NULL,
+            baslangic_saati TEXT NOT NULL,
+            bitis_saati TEXT NOT NULL
+        )
+        """
+    )
+
+    cur.execute(
+        """
         CREATE TABLE randevular (
             randevu_id TEXT PRIMARY KEY,
             hasta_id TEXT NOT NULL,
+            doktor_id TEXT NOT NULL,
             poliklinik TEXT NOT NULL,
             doktor TEXT NOT NULL,
             randevu_tarihi TEXT NOT NULL,
@@ -236,7 +257,8 @@ def sqlite_kaydet(db_adi, hastalar, randevular):
             zaman_dilimi TEXT NOT NULL,
             durum TEXT NOT NULL,
             onay_durumu TEXT NOT NULL,
-            FOREIGN KEY (hasta_id) REFERENCES hastalar (hasta_id)
+            FOREIGN KEY (hasta_id) REFERENCES hastalar (hasta_id),
+            FOREIGN KEY (doktor_id) REFERENCES doktorlar (doktor_id)
         )
         """
     )
@@ -244,7 +266,7 @@ def sqlite_kaydet(db_adi, hastalar, randevular):
     cur.execute(
         """
         CREATE UNIQUE INDEX ux_doktor_slot
-        ON randevular (doktor, randevu_tarihi, saat)
+        ON randevular (doktor_id, randevu_tarihi, saat)
         WHERE durum != 'İptal Edildi'
         """
     )
@@ -265,15 +287,30 @@ def sqlite_kaydet(db_adi, hastalar, randevular):
             hastalar,
         )
 
+    if doktorlar:
+        cur.executemany(
+            """
+            INSERT INTO doktorlar (
+                doktor_id, doktor_adi, poliklinik,
+                calisma_gunleri, baslangic_saati, bitis_saati
+            )
+            VALUES (
+                :doktor_id, :doktor_adi, :poliklinik,
+                :calisma_gunleri, :baslangic_saati, :bitis_saati
+            )
+            """,
+            doktorlar,
+        )
+
     if randevular:
         cur.executemany(
             """
             INSERT INTO randevular (
-                randevu_id, hasta_id, poliklinik, doktor,
+                randevu_id, hasta_id, doktor_id, poliklinik, doktor,
                 randevu_tarihi, saat, zaman_dilimi, durum, onay_durumu
             )
             VALUES (
-                :randevu_id, :hasta_id, :poliklinik, :doktor,
+                :randevu_id, :hasta_id, :doktor_id, :poliklinik, :doktor,
                 :randevu_tarihi, :saat, :zaman_dilimi, :durum, :onay_durumu
             )
             """,
@@ -285,21 +322,29 @@ def sqlite_kaydet(db_adi, hastalar, randevular):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="MHRS Çekirdek 1 - Anonim hasta ve randevu veri seti üretici")
+    ap = argparse.ArgumentParser(description="MHRS Çekirdek 1 - Anonim hasta, doktor ve randevu veri seti üretici")
     ap.add_argument("--hasta-sayisi", type=int, default=1000, help="Üretilecek hasta sayısı")
     ap.add_argument("--randevu-sayisi", type=int, default=2000, help="Üretilecek randevu sayısı")
     ap.add_argument("--seed", type=int, default=42, help="Tekrarlanabilirlik için rastgelelik tohumu")
+    ap.add_argument("--referans-tarih", help="Tekrarlanabilirlik için sabit referans tarih (YYYY-MM-DD)")
     ap.add_argument("--cikti", default=".", help="Çıktı klasörü")
     ap.add_argument("--db", default="mhrs_modul1.db", help="SQLite veritabanı dosya adı veya yolu")
     args = ap.parse_args()
+
+    referans_dt = (
+        datetime.strptime(args.referans_tarih, "%Y-%m-%d").replace(hour=12, minute=0)
+        if args.referans_tarih
+        else datetime.now()
+    )
 
     rng = random.Random(args.seed)
     os.makedirs(args.cikti, exist_ok=True)
 
     hastalar = hasta_uret(adet=args.hasta_sayisi, rng=rng)
-    randevular = randevu_uret(hastalar, adet=args.randevu_sayisi, rng=rng)
+    randevular = randevu_uret(hastalar, adet=args.randevu_sayisi, rng=rng, referans_dt=referans_dt)
 
     hastalar_csv = os.path.join(args.cikti, "hastalar.csv")
+    doktorlar_csv = os.path.join(args.cikti, "doktorlar.csv")
     randevular_csv = os.path.join(args.cikti, "randevular.csv")
     db_yolu = args.db if os.path.isabs(args.db) or os.path.dirname(args.db) else os.path.join(args.cikti, args.db)
     db_dir = os.path.dirname(db_yolu)
@@ -307,11 +352,15 @@ def main():
         os.makedirs(db_dir, exist_ok=True)
 
     csv_kaydet(hastalar_csv, hastalar, HASTA_ALANLARI)
+    csv_kaydet(doktorlar_csv, DOKTORLAR, DOKTOR_ALANLARI)
     csv_kaydet(randevular_csv, randevular, RANDEVU_ALANLARI)
-    sqlite_kaydet(db_yolu, hastalar, randevular)
+    sqlite_kaydet(db_yolu, hastalar, DOKTORLAR, randevular)
 
-    print(f"Çekirdek 1 tamamlandı: {len(hastalar)} hasta, {len(randevular)} randevu üretildi.")
-    print(f"Çıktılar: {hastalar_csv}, {randevular_csv}, {db_yolu}")
+    print(
+        f"Çekirdek 1 tamamlandı: {len(hastalar)} hasta, {len(DOKTORLAR)} doktor, "
+        f"{len(randevular)} randevu üretildi."
+    )
+    print(f"Çıktılar: {hastalar_csv}, {doktorlar_csv}, {randevular_csv}, {db_yolu}")
 
 
 if __name__ == "__main__":

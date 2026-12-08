@@ -1,0 +1,25 @@
+﻿doktor_id,doktor_adi,poliklinik,calisma_gunleri,baslangic_saati,bitis_saati
+D001,Dr. Ahmet Yılmaz,Dahiliye,Pazartesi-Cuma,09:00,17:00
+D002,Dr. Elif Kaya,Dahiliye,Pazartesi-Cuma,09:00,17:00
+D003,Dr. Mehmet Demir,Kardiyoloji,Pazartesi-Cuma,09:00,17:00
+D004,Dr. Zeynep Çelik,Kardiyoloji,Pazartesi-Cuma,09:00,17:00
+D005,Dr. Kemal Öztürk,Gastroenteroloji,Pazartesi-Cuma,09:00,17:00
+D006,Dr. Seda Aksoy,Gastroenteroloji,Pazartesi-Cuma,09:00,17:00
+D007,Dr. Canan Aydın,Göz Hastalıkları,Pazartesi-Cuma,09:00,17:00
+D008,Dr. Burak Şahin,Göz Hastalıkları,Pazartesi-Cuma,09:00,17:00
+D009,Dr. Selin Arslan,Kulak Burun Boğaz,Pazartesi-Cuma,09:00,17:00
+D010,Dr. Emre Koç,Kulak Burun Boğaz,Pazartesi-Cuma,09:00,17:00
+D011,Dr. Hakan Yıldız,Ortopedi,Pazartesi-Cuma,09:00,17:00
+D012,Dr. Merve Özdemir,Ortopedi,Pazartesi-Cuma,09:00,17:00
+D013,Dr. Tarık Güneş,Nöroloji,Pazartesi-Cuma,09:00,17:00
+D014,Dr. Deniz Polat,Nöroloji,Pazartesi-Cuma,09:00,17:00
+D015,Dr. İrem Kılıç,Dermatoloji,Pazartesi-Cuma,09:00,17:00
+D016,Dr. Ozan Kurt,Dermatoloji,Pazartesi-Cuma,09:00,17:00
+D017,Dr. Murat Erdoğan,Göğüs Hastalıkları,Pazartesi-Cuma,09:00,17:00
+D018,Dr. Aslı Çetin,Göğüs Hastalıkları,Pazartesi-Cuma,09:00,17:00
+D019,Dr. Serkan Taş,Üroloji,Pazartesi-Cuma,09:00,17:00
+D020,Dr. Cenk Acar,Üroloji,Pazartesi-Cuma,09:00,17:00
+D021,Dr. Yasemin Doğan,Kadın Hastalıkları ve Doğum,Pazartesi-Cuma,09:00,17:00
+D022,Dr. Pınar Bulut,Kadın Hastalıkları ve Doğum,Pazartesi-Cuma,09:00,17:00
+D023,Dr. Barış Yüksel,Psikiyatri,Pazartesi-Cuma,09:00,17:00
+D024,Dr. Meltem Eren,Psikiyatri,Pazartesi-Cuma,09:00,17:00

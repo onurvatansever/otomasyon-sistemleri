@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+_tmp*/
+.DS_Store
+Thumbs.db
+
+# Not: Ekip içinde merge çakışmalarını önlemek isterseniz aşağıdaki satırı açıp
+# SQLite ikili dosyasını repoya dahil etmeyebilirsiniz (modul1_calistir.py yeniden üretir):
+# *.db

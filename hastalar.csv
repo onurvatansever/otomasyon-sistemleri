@@ -1,1001 +1,1001 @@
 ﻿hasta_id,yas,cinsiyet,sehir,tercih_zaman
-H00001,45,E,Isparta,Sabah
-H00002,44,K,Bolu,Farketmez
-H00003,46,E,Amasya,Sabah
-H00004,26,K,Giresun,Sabah
-H00005,43,K,Karaman,Öğleden Sonra
-H00006,47,K,Sivas,Farketmez
-H00007,41,K,Samsun,Öğleden Sonra
-H00008,81,E,Denizli,Sabah
-H00009,62,K,Muş,Sabah
-H00010,43,E,Manisa,Farketmez
-H00011,47,E,Bayburt,Sabah
-H00012,52,E,Bilecik,Farketmez
-H00013,41,E,Bartın,Sabah
-H00014,70,K,Ankara,Farketmez
-H00015,49,K,Hakkari,Sabah
-H00016,61,E,Kars,Öğleden Sonra
-H00017,36,E,Kahramanmaraş,Sabah
-H00018,35,E,Balıkesir,Farketmez
-H00019,33,K,Diyarbakır,Öğleden Sonra
-H00020,31,E,İzmir,Farketmez
-H00021,42,E,Artvin,Sabah
-H00022,36,K,Kocaeli,Öğleden Sonra
-H00023,46,E,Giresun,Farketmez
-H00024,59,E,Niğde,Farketmez
-H00025,34,K,Batman,Farketmez
-H00026,50,E,Ardahan,Öğleden Sonra
-H00027,61,K,Çankırı,Farketmez
-H00028,37,E,Bingöl,Sabah
-H00029,53,K,Samsun,Farketmez
-H00030,39,K,Nevşehir,Öğleden Sonra
-H00031,31,E,Kırıkkale,Sabah
-H00032,36,K,Bayburt,Öğleden Sonra
-H00033,49,E,Siirt,Sabah
-H00034,32,E,Adana,Farketmez
-H00035,56,K,Van,Sabah
-H00036,38,E,Van,Farketmez
-H00037,52,K,Karaman,Farketmez
-H00038,63,K,Yalova,Öğleden Sonra
-H00039,39,E,Kırşehir,Sabah
-H00040,48,K,Hatay,Farketmez
-H00041,54,E,Aydın,Farketmez
-H00042,45,K,Çanakkale,Farketmez
-H00043,26,E,Aksaray,Farketmez
-H00044,50,E,Giresun,Farketmez
-H00045,48,E,Ordu,Farketmez
-H00046,21,E,Sinop,Farketmez
-H00047,35,K,Malatya,Sabah
-H00048,51,K,Iğdır,Sabah
-H00049,74,K,Hakkari,Sabah
-H00050,48,K,Kütahya,Sabah
-H00051,33,E,Giresun,Farketmez
-H00052,46,K,Bartın,Farketmez
-H00053,18,E,Erzurum,Sabah
-H00054,52,K,Siirt,Öğleden Sonra
-H00055,30,K,Bitlis,Sabah
-H00056,56,E,Malatya,Sabah
-H00057,47,E,Çankırı,Öğleden Sonra
-H00058,58,K,Kars,Öğleden Sonra
-H00059,47,E,Kırıkkale,Sabah
-H00060,86,K,Karaman,Sabah
-H00061,85,K,Edirne,Öğleden Sonra
-H00062,39,E,Tunceli,Sabah
-H00063,71,K,Muş,Sabah
-H00064,19,E,İstanbul,Öğleden Sonra
-H00065,41,E,Denizli,Sabah
-H00066,73,E,Giresun,Sabah
-H00067,28,E,Artvin,Sabah
-H00068,37,E,Van,Farketmez
-H00069,71,K,Erzincan,Sabah
-H00070,83,K,Hatay,Öğleden Sonra
-H00071,73,K,Ardahan,Farketmez
-H00072,71,K,Osmaniye,Sabah
-H00073,27,E,İstanbul,Sabah
-H00074,58,E,Hatay,Öğleden Sonra
-H00075,27,E,Tekirdağ,Öğleden Sonra
-H00076,62,K,Adıyaman,Öğleden Sonra
-H00077,31,K,Balıkesir,Farketmez
-H00078,32,K,Van,Öğleden Sonra
-H00079,58,K,Isparta,Öğleden Sonra
-H00080,59,E,Diyarbakır,Öğleden Sonra
-H00081,60,K,Kırıkkale,Öğleden Sonra
-H00082,24,K,Çankırı,Öğleden Sonra
-H00083,53,K,İzmir,Öğleden Sonra
-H00084,52,K,Malatya,Sabah
-H00085,34,E,Mersin,Sabah
-H00086,18,K,Samsun,Öğleden Sonra
-H00087,62,K,İstanbul,Sabah
-H00088,51,E,Kırıkkale,Farketmez
-H00089,45,K,Denizli,Farketmez
-H00090,48,K,Muğla,Farketmez
-H00091,30,K,Kırşehir,Öğleden Sonra
-H00092,41,K,Kahramanmaraş,Sabah
-H00093,37,E,Batman,Öğleden Sonra
-H00094,24,K,Hatay,Sabah
-H00095,78,E,Ağrı,Sabah
-H00096,42,E,Rize,Farketmez
-H00097,67,E,Diyarbakır,Farketmez
-H00098,24,K,Muş,Sabah
-H00099,55,E,Manisa,Öğleden Sonra
-H00100,38,K,Gümüşhane,Sabah
-H00101,38,E,Aydın,Öğleden Sonra
-H00102,33,E,Yozgat,Öğleden Sonra
-H00103,33,E,Ağrı,Sabah
-H00104,18,E,Elazığ,Farketmez
-H00105,60,K,Yalova,Öğleden Sonra
-H00106,44,E,Kocaeli,Öğleden Sonra
-H00107,31,E,Bartın,Sabah
-H00108,34,E,Ankara,Farketmez
-H00109,28,K,Mardin,Öğleden Sonra
-H00110,55,K,Kütahya,Farketmez
-H00111,34,E,Van,Öğleden Sonra
-H00112,77,E,Konya,Öğleden Sonra
-H00113,40,K,Sakarya,Farketmez
-H00114,27,E,Elazığ,Farketmez
-H00115,31,K,Kırklareli,Öğleden Sonra
-H00116,40,K,Siirt,Farketmez
-H00117,35,E,Sinop,Farketmez
-H00118,38,K,Yozgat,Öğleden Sonra
-H00119,59,K,Bilecik,Öğleden Sonra
-H00120,18,E,Bingöl,Sabah
-H00121,41,K,Çorum,Sabah
-H00122,36,K,Isparta,Öğleden Sonra
-H00123,25,E,Sakarya,Farketmez
-H00124,28,K,Nevşehir,Öğleden Sonra
-H00125,39,K,Bolu,Öğleden Sonra
-H00126,53,K,Elazığ,Farketmez
-H00127,42,K,Bursa,Öğleden Sonra
-H00128,46,K,Tokat,Farketmez
-H00129,26,E,Sinop,Farketmez
-H00130,43,E,Kırıkkale,Öğleden Sonra
-H00131,69,E,Sivas,Öğleden Sonra
-H00132,30,K,Kars,Farketmez
-H00133,34,E,Balıkesir,Farketmez
-H00134,48,E,Hatay,Öğleden Sonra
-H00135,29,K,Çankırı,Sabah
-H00136,78,K,Nevşehir,Farketmez
-H00137,54,E,Rize,Öğleden Sonra
-H00138,57,E,Sakarya,Sabah
-H00139,52,K,Bartın,Öğleden Sonra
-H00140,64,E,Adana,Öğleden Sonra
-H00141,42,E,Bayburt,Farketmez
-H00142,63,K,Şanlıurfa,Sabah
-H00143,44,E,Malatya,Farketmez
-H00144,66,E,Edirne,Öğleden Sonra
-H00145,89,K,Niğde,Farketmez
-H00146,24,K,Bilecik,Farketmez
-H00147,18,K,Antalya,Öğleden Sonra
-H00148,62,E,Konya,Sabah
-H00149,32,E,Kars,Öğleden Sonra
-H00150,51,E,Bilecik,Öğleden Sonra
-H00151,68,E,Gümüşhane,Farketmez
-H00152,50,K,Ankara,Sabah
-H00153,58,K,Osmaniye,Sabah
-H00154,43,K,Çanakkale,Öğleden Sonra
-H00155,36,K,Tokat,Farketmez
-H00156,28,E,Muğla,Sabah
-H00157,18,K,Diyarbakır,Öğleden Sonra
-H00158,20,K,Ardahan,Sabah
-H00159,67,E,Niğde,Farketmez
-H00160,37,K,Balıkesir,Farketmez
-H00161,38,K,Kırklareli,Farketmez
-H00162,25,K,Şırnak,Sabah
-H00163,37,E,Aydın,Farketmez
-H00164,62,E,Adıyaman,Öğleden Sonra
-H00165,51,E,Tekirdağ,Farketmez
-H00166,40,K,Siirt,Sabah
-H00167,43,E,Kilis,Farketmez
-H00168,18,E,Tokat,Öğleden Sonra
-H00169,57,E,Isparta,Sabah
-H00170,27,E,Sivas,Sabah
-H00171,47,E,Malatya,Sabah
-H00172,25,E,Konya,Sabah
-H00173,31,E,Malatya,Öğleden Sonra
-H00174,48,E,Batman,Sabah
-H00175,36,K,Rize,Öğleden Sonra
-H00176,46,K,Trabzon,Farketmez
-H00177,43,K,Bingöl,Öğleden Sonra
-H00178,29,K,Ordu,Farketmez
-H00179,48,E,Trabzon,Farketmez
-H00180,72,E,Samsun,Farketmez
-H00181,32,E,İzmir,Öğleden Sonra
-H00182,42,E,Hakkari,Sabah
-H00183,44,K,Erzurum,Sabah
-H00184,32,E,Kars,Farketmez
-H00185,23,E,Bitlis,Sabah
-H00186,32,E,Hakkari,Öğleden Sonra
-H00187,48,K,Kars,Sabah
-H00188,50,K,Kırıkkale,Öğleden Sonra
-H00189,44,E,Bolu,Sabah
-H00190,39,E,Trabzon,Öğleden Sonra
-H00191,37,K,Mersin,Öğleden Sonra
-H00192,51,K,Aydın,Öğleden Sonra
-H00193,25,K,Denizli,Sabah
-H00194,48,E,Bilecik,Sabah
-H00195,68,K,Zonguldak,Öğleden Sonra
-H00196,67,E,Sinop,Öğleden Sonra
-H00197,80,E,Şırnak,Farketmez
-H00198,18,K,Kilis,Farketmez
-H00199,70,K,İstanbul,Farketmez
-H00200,64,K,Diyarbakır,Sabah
-H00201,50,K,Rize,Öğleden Sonra
-H00202,53,E,Kayseri,Sabah
-H00203,50,E,Balıkesir,Farketmez
-H00204,73,K,İstanbul,Farketmez
-H00205,21,K,Samsun,Sabah
-H00206,31,K,Denizli,Öğleden Sonra
-H00207,50,K,Kırşehir,Farketmez
-H00208,41,E,Sinop,Sabah
-H00209,33,E,İzmir,Farketmez
-H00210,50,E,Sinop,Sabah
-H00211,18,E,Karabük,Öğleden Sonra
-H00212,26,K,Bingöl,Sabah
-H00213,78,K,İzmir,Farketmez
-H00214,39,K,Elazığ,Öğleden Sonra
-H00215,29,E,Erzincan,Farketmez
-H00216,45,E,Şanlıurfa,Sabah
-H00217,30,E,Bolu,Sabah
-H00218,50,E,Rize,Farketmez
-H00219,22,E,Kırıkkale,Sabah
-H00220,48,E,Bingöl,Öğleden Sonra
-H00221,47,E,Yozgat,Sabah
-H00222,55,E,Rize,Sabah
-H00223,53,E,Düzce,Öğleden Sonra
-H00224,62,K,Gaziantep,Öğleden Sonra
-H00225,18,E,Şanlıurfa,Sabah
-H00226,35,K,Düzce,Farketmez
-H00227,55,E,Kırıkkale,Sabah
-H00228,22,E,Bingöl,Sabah
-H00229,85,E,Bursa,Farketmez
-H00230,45,K,Uşak,Farketmez
-H00231,40,E,Tunceli,Öğleden Sonra
-H00232,73,K,Tekirdağ,Farketmez
-H00233,54,K,Aydın,Öğleden Sonra
-H00234,56,E,Malatya,Farketmez
-H00235,47,E,Iğdır,Farketmez
-H00236,48,E,Denizli,Öğleden Sonra
-H00237,32,E,Tekirdağ,Öğleden Sonra
-H00238,43,K,Hatay,Farketmez
-H00239,22,E,Ankara,Öğleden Sonra
-H00240,69,E,Muş,Öğleden Sonra
-H00241,77,K,Uşak,Sabah
-H00242,45,K,Van,Farketmez
-H00243,43,E,Bitlis,Farketmez
-H00244,54,E,Adıyaman,Farketmez
-H00245,68,K,Balıkesir,Öğleden Sonra
-H00246,74,E,Malatya,Farketmez
-H00247,38,E,Bayburt,Öğleden Sonra
-H00248,24,E,Düzce,Farketmez
-H00249,62,K,Osmaniye,Sabah
-H00250,34,K,Düzce,Farketmez
-H00251,90,K,Siirt,Sabah
-H00252,19,K,Sinop,Sabah
-H00253,34,K,Konya,Sabah
-H00254,18,E,Kahramanmaraş,Öğleden Sonra
-H00255,35,E,Şırnak,Farketmez
-H00256,52,K,Edirne,Sabah
-H00257,77,K,Uşak,Farketmez
-H00258,63,K,Hakkari,Öğleden Sonra
-H00259,35,K,Tokat,Öğleden Sonra
-H00260,33,K,Balıkesir,Öğleden Sonra
-H00261,90,E,Samsun,Farketmez
-H00262,30,E,Tekirdağ,Öğleden Sonra
-H00263,52,E,Bolu,Sabah
-H00264,63,E,Bartın,Öğleden Sonra
-H00265,18,E,Afyonkarahisar,Farketmez
-H00266,23,E,Kars,Sabah
-H00267,23,K,Karabük,Farketmez
-H00268,37,E,Kastamonu,Sabah
-H00269,35,K,Osmaniye,Öğleden Sonra
-H00270,37,K,Düzce,Sabah
-H00271,67,E,Sinop,Sabah
-H00272,33,E,Çanakkale,Sabah
-H00273,60,E,Elazığ,Sabah
-H00274,39,K,Karaman,Öğleden Sonra
-H00275,18,K,Mersin,Öğleden Sonra
-H00276,40,E,Malatya,Sabah
-H00277,40,K,Niğde,Farketmez
-H00278,48,E,Bingöl,Öğleden Sonra
-H00279,68,E,Muğla,Farketmez
-H00280,49,E,Ardahan,Öğleden Sonra
-H00281,65,K,Hakkari,Öğleden Sonra
-H00282,18,K,Osmaniye,Farketmez
-H00283,36,K,Tokat,Farketmez
-H00284,68,E,Rize,Sabah
-H00285,73,E,Uşak,Sabah
-H00286,79,K,Hatay,Farketmez
-H00287,59,E,Iğdır,Farketmez
-H00288,61,K,Sakarya,Farketmez
-H00289,63,E,Kars,Sabah
-H00290,58,E,Giresun,Öğleden Sonra
-H00291,35,E,Bitlis,Farketmez
-H00292,51,E,Karaman,Farketmez
-H00293,36,K,Bursa,Öğleden Sonra
-H00294,60,K,Giresun,Farketmez
-H00295,18,K,Kütahya,Sabah
-H00296,18,K,Şırnak,Sabah
-H00297,73,K,Iğdır,Sabah
-H00298,59,K,Kütahya,Sabah
-H00299,53,E,Çorum,Sabah
-H00300,25,E,Elazığ,Sabah
-H00301,45,K,Kahramanmaraş,Sabah
-H00302,44,E,Afyonkarahisar,Sabah
-H00303,46,E,Aksaray,Sabah
-H00304,56,K,Trabzon,Öğleden Sonra
-H00305,51,K,Sivas,Farketmez
-H00306,27,K,Kilis,Sabah
-H00307,42,E,Tekirdağ,Farketmez
-H00308,18,K,Artvin,Öğleden Sonra
-H00309,57,K,Şanlıurfa,Farketmez
-H00310,32,E,Balıkesir,Sabah
-H00311,43,K,Kars,Farketmez
-H00312,56,E,Muş,Farketmez
-H00313,29,E,Bitlis,Farketmez
-H00314,43,K,Kırıkkale,Farketmez
-H00315,59,K,Rize,Öğleden Sonra
-H00316,34,E,Ordu,Öğleden Sonra
-H00317,45,E,Mersin,Öğleden Sonra
-H00318,32,K,Trabzon,Sabah
-H00319,53,E,Bitlis,Farketmez
-H00320,51,E,Çanakkale,Farketmez
-H00321,87,E,Bursa,Öğleden Sonra
-H00322,63,E,Samsun,Farketmez
-H00323,60,E,Kahramanmaraş,Sabah
-H00324,51,K,Denizli,Farketmez
-H00325,18,E,Batman,Öğleden Sonra
-H00326,51,K,Kars,Farketmez
-H00327,50,K,Karabük,Farketmez
-H00328,65,E,Ağrı,Sabah
-H00329,43,E,Manisa,Sabah
-H00330,76,K,Çorum,Farketmez
-H00331,43,K,Bingöl,Farketmez
-H00332,42,K,Muş,Öğleden Sonra
-H00333,37,E,Konya,Farketmez
-H00334,50,K,Antalya,Sabah
-H00335,60,K,İzmir,Öğleden Sonra
-H00336,67,E,Şanlıurfa,Farketmez
-H00337,34,K,Manisa,Öğleden Sonra
-H00338,52,K,Kastamonu,Farketmez
-H00339,38,E,Ankara,Sabah
-H00340,29,E,Yalova,Sabah
-H00341,61,K,Çankırı,Öğleden Sonra
-H00342,48,E,Konya,Sabah
-H00343,75,K,Çanakkale,Öğleden Sonra
-H00344,48,K,Van,Farketmez
-H00345,62,K,Niğde,Farketmez
-H00346,20,K,Siirt,Sabah
-H00347,40,E,Bartın,Öğleden Sonra
-H00348,49,E,Sakarya,Öğleden Sonra
-H00349,50,E,Edirne,Farketmez
-H00350,49,E,Mardin,Sabah
-H00351,40,E,Iğdır,Öğleden Sonra
-H00352,50,K,Niğde,Öğleden Sonra
-H00353,47,K,Balıkesir,Farketmez
-H00354,35,K,Aksaray,Farketmez
-H00355,57,E,Çorum,Sabah
-H00356,75,K,Çorum,Öğleden Sonra
-H00357,55,K,Elazığ,Farketmez
-H00358,69,E,Tokat,Farketmez
-H00359,48,E,Düzce,Öğleden Sonra
-H00360,28,K,Sinop,Sabah
-H00361,23,E,Iğdır,Sabah
-H00362,52,E,Van,Sabah
-H00363,40,K,Muğla,Öğleden Sonra
-H00364,64,K,Bingöl,Farketmez
-H00365,33,K,Sivas,Farketmez
-H00366,38,K,Konya,Farketmez
-H00367,37,K,Sivas,Sabah
-H00368,48,E,Bilecik,Farketmez
-H00369,44,E,Sinop,Farketmez
-H00370,43,K,Mardin,Öğleden Sonra
-H00371,62,E,Yalova,Sabah
-H00372,39,E,Aydın,Öğleden Sonra
-H00373,68,E,Mersin,Farketmez
-H00374,61,K,Kütahya,Sabah
-H00375,39,E,Kırşehir,Farketmez
-H00376,42,E,Çanakkale,Farketmez
-H00377,45,E,Kütahya,Sabah
-H00378,40,K,Samsun,Farketmez
-H00379,37,K,Giresun,Öğleden Sonra
-H00380,59,E,Erzurum,Sabah
-H00381,57,E,Bitlis,Farketmez
-H00382,47,K,Malatya,Farketmez
-H00383,58,K,Erzincan,Farketmez
-H00384,59,K,Sinop,Sabah
-H00385,25,K,Sinop,Farketmez
-H00386,61,E,Sivas,Sabah
-H00387,33,E,Erzurum,Öğleden Sonra
-H00388,44,E,Tokat,Öğleden Sonra
-H00389,51,E,Diyarbakır,Sabah
-H00390,27,K,Mersin,Sabah
-H00391,25,K,Zonguldak,Sabah
-H00392,20,E,Bilecik,Sabah
-H00393,42,K,Siirt,Sabah
-H00394,84,K,Sivas,Öğleden Sonra
-H00395,63,E,Van,Öğleden Sonra
-H00396,40,K,Nevşehir,Sabah
-H00397,44,K,Kütahya,Sabah
-H00398,50,K,Amasya,Öğleden Sonra
-H00399,64,K,Trabzon,Öğleden Sonra
-H00400,37,K,Bilecik,Sabah
-H00401,46,E,Burdur,Öğleden Sonra
-H00402,79,K,Kırklareli,Sabah
-H00403,64,E,Aydın,Sabah
-H00404,52,E,Yalova,Farketmez
-H00405,67,K,Çorum,Öğleden Sonra
-H00406,49,E,Adana,Farketmez
-H00407,34,K,Bilecik,Farketmez
-H00408,65,E,Aydın,Farketmez
-H00409,18,K,Nevşehir,Öğleden Sonra
-H00410,39,K,Nevşehir,Öğleden Sonra
-H00411,47,K,Manisa,Sabah
-H00412,50,K,Ardahan,Farketmez
-H00413,47,E,Karaman,Öğleden Sonra
-H00414,38,K,Tokat,Farketmez
-H00415,36,K,Aydın,Farketmez
-H00416,48,E,Amasya,Öğleden Sonra
-H00417,56,K,Kocaeli,Öğleden Sonra
-H00418,76,E,Karaman,Öğleden Sonra
-H00419,46,K,Kastamonu,Öğleden Sonra
-H00420,75,K,Kütahya,Öğleden Sonra
-H00421,59,E,Sinop,Öğleden Sonra
-H00422,58,E,Erzincan,Öğleden Sonra
-H00423,41,E,Bilecik,Farketmez
-H00424,32,E,Bilecik,Öğleden Sonra
-H00425,22,E,Konya,Sabah
-H00426,28,K,Konya,Farketmez
-H00427,42,E,Edirne,Farketmez
-H00428,65,E,Manisa,Öğleden Sonra
-H00429,80,E,Kilis,Öğleden Sonra
-H00430,56,E,Artvin,Sabah
-H00431,39,K,Ağrı,Sabah
-H00432,32,E,Amasya,Sabah
-H00433,74,E,Mardin,Öğleden Sonra
-H00434,59,K,Karabük,Sabah
-H00435,29,E,Sinop,Sabah
-H00436,18,K,Aksaray,Öğleden Sonra
-H00437,27,K,Burdur,Sabah
-H00438,62,K,Uşak,Farketmez
-H00439,30,E,İstanbul,Farketmez
-H00440,61,E,Giresun,Farketmez
-H00441,39,E,Eskişehir,Sabah
-H00442,84,K,Balıkesir,Öğleden Sonra
-H00443,60,K,Kocaeli,Farketmez
-H00444,71,E,Aydın,Farketmez
-H00445,18,K,Elazığ,Öğleden Sonra
-H00446,38,K,Bursa,Sabah
-H00447,50,E,Ağrı,Öğleden Sonra
-H00448,35,E,Tokat,Farketmez
-H00449,71,K,Kırşehir,Öğleden Sonra
-H00450,73,E,Aksaray,Öğleden Sonra
-H00451,51,K,Çanakkale,Öğleden Sonra
-H00452,18,K,Sivas,Öğleden Sonra
-H00453,40,K,Çanakkale,Öğleden Sonra
-H00454,33,K,Bursa,Farketmez
-H00455,53,E,Gümüşhane,Öğleden Sonra
-H00456,55,E,Bilecik,Öğleden Sonra
-H00457,61,E,Çanakkale,Farketmez
-H00458,87,E,Kilis,Farketmez
-H00459,67,K,Edirne,Farketmez
-H00460,60,E,Şırnak,Sabah
-H00461,49,K,Bartın,Öğleden Sonra
-H00462,43,K,Bartın,Öğleden Sonra
-H00463,44,E,Kırklareli,Öğleden Sonra
-H00464,44,K,Ordu,Öğleden Sonra
-H00465,22,K,Sinop,Öğleden Sonra
-H00466,54,E,Tokat,Sabah
-H00467,42,E,Manisa,Öğleden Sonra
-H00468,55,K,Muğla,Farketmez
-H00469,33,E,Bursa,Öğleden Sonra
-H00470,41,E,Isparta,Sabah
-H00471,59,E,Kilis,Öğleden Sonra
-H00472,55,K,Diyarbakır,Öğleden Sonra
-H00473,72,K,Diyarbakır,Öğleden Sonra
-H00474,36,E,Uşak,Öğleden Sonra
-H00475,40,E,Van,Öğleden Sonra
-H00476,47,K,Giresun,Farketmez
-H00477,44,E,Yalova,Farketmez
-H00478,51,E,Kastamonu,Farketmez
-H00479,55,K,İstanbul,Farketmez
-H00480,47,E,Ordu,Öğleden Sonra
-H00481,52,K,Mardin,Farketmez
-H00482,49,E,Balıkesir,Öğleden Sonra
-H00483,18,E,Osmaniye,Farketmez
-H00484,46,K,Çanakkale,Sabah
-H00485,23,E,Batman,Öğleden Sonra
-H00486,66,K,Eskişehir,Farketmez
-H00487,27,K,Amasya,Sabah
-H00488,46,E,Trabzon,Farketmez
-H00489,25,K,Konya,Farketmez
-H00490,53,E,Diyarbakır,Öğleden Sonra
-H00491,75,E,Iğdır,Öğleden Sonra
-H00492,45,E,Şırnak,Öğleden Sonra
-H00493,44,E,Burdur,Öğleden Sonra
-H00494,47,E,Düzce,Sabah
-H00495,36,K,Antalya,Farketmez
-H00496,39,E,Edirne,Farketmez
-H00497,31,E,Çorum,Farketmez
-H00498,30,K,Amasya,Farketmez
-H00499,55,K,Sinop,Öğleden Sonra
-H00500,44,E,Denizli,Öğleden Sonra
-H00501,41,E,Artvin,Farketmez
-H00502,31,K,Zonguldak,Sabah
-H00503,18,E,Aksaray,Öğleden Sonra
-H00504,25,E,Elazığ,Öğleden Sonra
-H00505,60,E,İstanbul,Farketmez
-H00506,39,E,Erzurum,Sabah
-H00507,44,E,Kastamonu,Farketmez
-H00508,61,K,Şanlıurfa,Öğleden Sonra
-H00509,25,E,Kastamonu,Sabah
-H00510,50,E,Niğde,Öğleden Sonra
-H00511,76,E,Ankara,Öğleden Sonra
-H00512,38,K,Manisa,Öğleden Sonra
-H00513,31,K,Eskişehir,Farketmez
-H00514,24,E,Batman,Farketmez
-H00515,46,K,Isparta,Sabah
-H00516,55,K,Hakkari,Sabah
-H00517,59,E,Bitlis,Farketmez
-H00518,56,K,Adana,Farketmez
-H00519,57,E,Tunceli,Farketmez
-H00520,46,K,Kastamonu,Öğleden Sonra
-H00521,46,K,Bartın,Sabah
-H00522,53,K,Elazığ,Öğleden Sonra
-H00523,55,K,Niğde,Öğleden Sonra
-H00524,40,K,Kayseri,Sabah
-H00525,69,K,Kütahya,Öğleden Sonra
-H00526,48,E,Karaman,Farketmez
-H00527,18,E,İzmir,Sabah
-H00528,49,K,Kütahya,Sabah
-H00529,44,K,Adıyaman,Farketmez
-H00530,23,E,Kayseri,Farketmez
-H00531,42,E,Samsun,Farketmez
-H00532,37,E,Bingöl,Öğleden Sonra
-H00533,42,K,Tunceli,Öğleden Sonra
-H00534,38,K,Adana,Öğleden Sonra
-H00535,33,E,Kütahya,Öğleden Sonra
-H00536,59,K,İstanbul,Farketmez
-H00537,39,K,Tokat,Öğleden Sonra
-H00538,57,K,Ordu,Farketmez
-H00539,18,E,Bursa,Farketmez
-H00540,46,E,Muğla,Farketmez
-H00541,55,E,Denizli,Öğleden Sonra
-H00542,89,E,Sakarya,Farketmez
-H00543,29,K,Isparta,Farketmez
-H00544,41,K,Aksaray,Öğleden Sonra
-H00545,31,K,Artvin,Farketmez
-H00546,44,K,Bartın,Farketmez
-H00547,56,E,Burdur,Farketmez
-H00548,59,K,Ardahan,Öğleden Sonra
-H00549,64,K,Tekirdağ,Sabah
-H00550,58,E,Tekirdağ,Farketmez
-H00551,65,E,Afyonkarahisar,Öğleden Sonra
-H00552,54,E,Adana,Farketmez
-H00553,48,E,Manisa,Farketmez
-H00554,53,K,Karaman,Sabah
-H00555,53,E,Amasya,Öğleden Sonra
-H00556,44,E,Erzincan,Sabah
-H00557,52,E,Muğla,Öğleden Sonra
-H00558,18,E,Muş,Öğleden Sonra
-H00559,85,K,Manisa,Sabah
-H00560,68,K,Bayburt,Öğleden Sonra
-H00561,20,K,Adana,Sabah
-H00562,42,E,Tokat,Farketmez
-H00563,44,E,Hakkari,Sabah
-H00564,29,E,Manisa,Sabah
-H00565,41,K,Amasya,Farketmez
-H00566,87,E,Kilis,Sabah
-H00567,47,K,Sivas,Farketmez
-H00568,53,K,Isparta,Farketmez
-H00569,65,K,Artvin,Sabah
-H00570,52,E,Hakkari,Farketmez
-H00571,27,E,Hatay,Öğleden Sonra
-H00572,37,K,Zonguldak,Sabah
-H00573,35,K,Düzce,Farketmez
-H00574,54,E,Batman,Öğleden Sonra
-H00575,62,E,Aksaray,Öğleden Sonra
-H00576,52,E,Rize,Sabah
-H00577,44,E,Hatay,Sabah
-H00578,57,E,Çorum,Öğleden Sonra
-H00579,66,E,Batman,Farketmez
-H00580,36,K,Nevşehir,Sabah
-H00581,47,K,Sivas,Öğleden Sonra
-H00582,62,K,Bayburt,Farketmez
-H00583,50,E,Karabük,Farketmez
-H00584,42,K,Balıkesir,Sabah
-H00585,55,K,Tunceli,Sabah
-H00586,26,E,Kırklareli,Sabah
-H00587,50,K,Tunceli,Sabah
-H00588,58,K,Niğde,Sabah
-H00589,19,E,Tokat,Farketmez
-H00590,38,E,Kırşehir,Öğleden Sonra
-H00591,25,E,Bitlis,Farketmez
-H00592,74,E,Kocaeli,Sabah
-H00593,35,K,Çorum,Sabah
-H00594,60,E,Kırıkkale,Farketmez
-H00595,31,K,Eskişehir,Öğleden Sonra
-H00596,39,K,Muş,Farketmez
-H00597,57,E,Mersin,Öğleden Sonra
-H00598,30,E,Tekirdağ,Sabah
-H00599,45,K,Karaman,Öğleden Sonra
-H00600,31,K,Karaman,Farketmez
-H00601,67,K,Antalya,Sabah
-H00602,42,E,Çankırı,Farketmez
-H00603,50,K,Giresun,Farketmez
-H00604,73,E,Muğla,Sabah
-H00605,28,E,Şanlıurfa,Sabah
-H00606,30,K,Bayburt,Farketmez
-H00607,44,E,Bayburt,Öğleden Sonra
-H00608,49,K,Van,Farketmez
-H00609,33,K,Bolu,Sabah
-H00610,20,K,Hatay,Sabah
-H00611,38,E,İzmir,Öğleden Sonra
-H00612,38,K,Muğla,Öğleden Sonra
-H00613,35,K,Kırklareli,Farketmez
-H00614,50,K,Amasya,Sabah
-H00615,33,E,Artvin,Farketmez
-H00616,56,K,Edirne,Sabah
-H00617,29,E,Şırnak,Sabah
-H00618,47,K,Hakkari,Sabah
-H00619,68,E,İzmir,Sabah
-H00620,32,K,Kars,Farketmez
-H00621,43,E,Afyonkarahisar,Sabah
-H00622,45,K,Niğde,Sabah
-H00623,40,E,Karaman,Öğleden Sonra
-H00624,68,E,Çankırı,Farketmez
-H00625,44,E,Antalya,Sabah
-H00626,27,E,Hakkari,Sabah
-H00627,31,E,Konya,Sabah
-H00628,72,E,Sivas,Öğleden Sonra
-H00629,50,E,Siirt,Sabah
-H00630,68,E,Bilecik,Farketmez
-H00631,43,K,Bilecik,Öğleden Sonra
-H00632,59,K,Muş,Farketmez
-H00633,49,E,Kocaeli,Öğleden Sonra
-H00634,37,K,Bingöl,Sabah
-H00635,64,E,Bolu,Sabah
-H00636,41,K,Erzincan,Öğleden Sonra
-H00637,26,E,Bolu,Sabah
-H00638,54,K,Kahramanmaraş,Farketmez
-H00639,66,E,Nevşehir,Sabah
-H00640,60,E,Rize,Öğleden Sonra
-H00641,52,K,Bartın,Farketmez
-H00642,20,K,Muş,Sabah
-H00643,56,E,Çorum,Sabah
-H00644,58,K,Siirt,Öğleden Sonra
-H00645,30,K,Mardin,Öğleden Sonra
-H00646,56,K,Düzce,Öğleden Sonra
-H00647,38,K,Çankırı,Öğleden Sonra
-H00648,41,K,Niğde,Öğleden Sonra
-H00649,56,E,Sinop,Öğleden Sonra
-H00650,33,E,Yalova,Sabah
-H00651,40,K,Tunceli,Öğleden Sonra
-H00652,69,K,Niğde,Öğleden Sonra
-H00653,40,E,Bartın,Sabah
-H00654,72,E,Muş,Öğleden Sonra
-H00655,54,K,Şırnak,Sabah
-H00656,31,K,Kırıkkale,Sabah
-H00657,65,K,Sinop,Öğleden Sonra
-H00658,41,K,Rize,Farketmez
-H00659,23,K,Mersin,Farketmez
-H00660,47,K,Samsun,Öğleden Sonra
-H00661,90,E,Ardahan,Öğleden Sonra
-H00662,70,E,Karaman,Sabah
-H00663,51,K,Bolu,Sabah
-H00664,31,E,Edirne,Farketmez
-H00665,30,E,Kütahya,Öğleden Sonra
-H00666,33,K,Adıyaman,Sabah
-H00667,46,K,Sivas,Öğleden Sonra
-H00668,67,E,Tokat,Farketmez
-H00669,30,E,Ağrı,Öğleden Sonra
-H00670,36,K,Kayseri,Öğleden Sonra
-H00671,53,K,Manisa,Öğleden Sonra
-H00672,44,E,Tekirdağ,Sabah
-H00673,31,K,Sinop,Farketmez
-H00674,45,E,Kocaeli,Sabah
-H00675,37,K,Afyonkarahisar,Öğleden Sonra
-H00676,76,K,Edirne,Farketmez
-H00677,47,K,Kütahya,Farketmez
-H00678,58,E,Tokat,Sabah
-H00679,54,K,Siirt,Öğleden Sonra
-H00680,24,K,Kilis,Sabah
-H00681,30,K,Giresun,Sabah
-H00682,53,E,Aydın,Farketmez
-H00683,75,K,Mardin,Öğleden Sonra
-H00684,68,K,Tekirdağ,Sabah
-H00685,44,E,Yalova,Öğleden Sonra
-H00686,81,E,Iğdır,Sabah
-H00687,28,K,Kırklareli,Farketmez
-H00688,74,K,Çankırı,Öğleden Sonra
-H00689,58,K,Muğla,Farketmez
-H00690,57,K,Yozgat,Öğleden Sonra
-H00691,39,E,Samsun,Sabah
-H00692,52,E,Bayburt,Farketmez
-H00693,81,K,Batman,Sabah
-H00694,28,E,Kastamonu,Sabah
-H00695,60,K,Kahramanmaraş,Sabah
-H00696,77,E,Çankırı,Sabah
-H00697,64,E,Rize,Farketmez
-H00698,18,E,Sakarya,Farketmez
-H00699,58,K,Şırnak,Sabah
-H00700,30,K,Kayseri,Sabah
-H00701,44,K,Tekirdağ,Farketmez
-H00702,68,E,Kırıkkale,Farketmez
-H00703,53,E,Karaman,Sabah
-H00704,52,E,Karaman,Sabah
-H00705,55,K,Kırklareli,Sabah
-H00706,46,E,İstanbul,Öğleden Sonra
-H00707,52,K,Hatay,Sabah
-H00708,41,E,Kilis,Farketmez
-H00709,26,K,Gaziantep,Sabah
-H00710,57,E,Bayburt,Öğleden Sonra
-H00711,39,E,Kayseri,Farketmez
-H00712,41,E,Yozgat,Farketmez
-H00713,51,E,Artvin,Öğleden Sonra
-H00714,39,K,Çanakkale,Sabah
-H00715,56,K,Niğde,Öğleden Sonra
-H00716,59,K,Bartın,Farketmez
-H00717,45,E,Balıkesir,Farketmez
-H00718,64,K,Ordu,Farketmez
-H00719,47,E,Tekirdağ,Öğleden Sonra
-H00720,21,E,Ardahan,Sabah
-H00721,69,K,Tekirdağ,Farketmez
-H00722,23,E,Aydın,Farketmez
-H00723,18,K,Uşak,Öğleden Sonra
-H00724,74,E,Kastamonu,Öğleden Sonra
-H00725,38,E,Malatya,Farketmez
-H00726,44,K,Ankara,Sabah
-H00727,24,K,Bursa,Sabah
-H00728,24,E,Tekirdağ,Sabah
-H00729,65,K,Kırklareli,Sabah
-H00730,46,E,Bingöl,Farketmez
-H00731,42,K,Antalya,Öğleden Sonra
-H00732,52,E,Hakkari,Öğleden Sonra
-H00733,32,K,Giresun,Öğleden Sonra
-H00734,25,K,Çanakkale,Farketmez
-H00735,51,K,Adıyaman,Farketmez
-H00736,72,E,Bursa,Öğleden Sonra
-H00737,40,K,Nevşehir,Sabah
-H00738,29,K,Bolu,Öğleden Sonra
-H00739,37,E,Çankırı,Farketmez
-H00740,58,K,Aydın,Farketmez
-H00741,25,K,Sinop,Öğleden Sonra
-H00742,38,K,Düzce,Farketmez
-H00743,57,E,Giresun,Sabah
-H00744,61,K,Çankırı,Sabah
-H00745,33,E,Kocaeli,Sabah
-H00746,38,K,Kars,Farketmez
-H00747,66,E,Ağrı,Farketmez
-H00748,58,E,Gaziantep,Farketmez
-H00749,38,E,Kayseri,Farketmez
-H00750,40,K,Hatay,Öğleden Sonra
-H00751,37,K,Aksaray,Sabah
-H00752,55,E,Kocaeli,Sabah
-H00753,22,E,Mardin,Farketmez
-H00754,68,K,Trabzon,Sabah
-H00755,53,E,Giresun,Sabah
-H00756,48,K,Niğde,Farketmez
-H00757,41,E,Samsun,Farketmez
-H00758,73,E,Bilecik,Farketmez
-H00759,24,E,Bilecik,Öğleden Sonra
-H00760,42,K,Yozgat,Sabah
-H00761,57,E,Niğde,Farketmez
-H00762,45,K,Kırşehir,Farketmez
-H00763,18,K,Artvin,Sabah
-H00764,63,K,Siirt,Sabah
-H00765,25,E,Elazığ,Sabah
-H00766,54,K,Çankırı,Farketmez
-H00767,67,E,Zonguldak,Farketmez
-H00768,48,E,Edirne,Öğleden Sonra
-H00769,68,E,Bursa,Sabah
-H00770,68,E,Samsun,Öğleden Sonra
-H00771,34,K,Uşak,Öğleden Sonra
-H00772,45,E,Artvin,Öğleden Sonra
-H00773,54,K,Mersin,Sabah
-H00774,39,K,Hakkari,Farketmez
-H00775,42,K,Isparta,Sabah
-H00776,47,E,Mardin,Öğleden Sonra
-H00777,56,K,Kırıkkale,Farketmez
-H00778,42,E,Gümüşhane,Öğleden Sonra
-H00779,47,E,İzmir,Sabah
-H00780,85,E,Bursa,Farketmez
-H00781,44,K,Zonguldak,Sabah
-H00782,42,E,Aydın,Öğleden Sonra
-H00783,67,E,Konya,Sabah
-H00784,25,E,Adıyaman,Öğleden Sonra
-H00785,54,E,Osmaniye,Sabah
-H00786,68,E,Muğla,Farketmez
-H00787,90,K,Karaman,Sabah
-H00788,37,K,Adana,Öğleden Sonra
-H00789,68,K,Kütahya,Sabah
-H00790,50,E,Kırşehir,Sabah
-H00791,60,E,Şanlıurfa,Sabah
-H00792,90,K,Kars,Sabah
-H00793,59,E,Muğla,Öğleden Sonra
-H00794,50,K,Ardahan,Sabah
-H00795,23,E,Balıkesir,Farketmez
-H00796,46,K,Siirt,Farketmez
-H00797,59,E,Kocaeli,Öğleden Sonra
-H00798,44,E,Kocaeli,Öğleden Sonra
-H00799,46,K,Çankırı,Farketmez
-H00800,54,K,Denizli,Sabah
-H00801,57,E,Bursa,Farketmez
-H00802,63,E,Gaziantep,Öğleden Sonra
-H00803,42,K,Bingöl,Sabah
-H00804,59,E,Karabük,Sabah
-H00805,54,K,Bingöl,Farketmez
-H00806,80,K,Kahramanmaraş,Öğleden Sonra
-H00807,22,E,Elazığ,Sabah
-H00808,45,E,Sivas,Farketmez
-H00809,47,E,Bolu,Sabah
-H00810,34,K,Adıyaman,Sabah
-H00811,70,K,Eskişehir,Öğleden Sonra
-H00812,18,E,Düzce,Farketmez
-H00813,67,K,Afyonkarahisar,Sabah
-H00814,58,K,Sinop,Sabah
-H00815,75,E,Bursa,Sabah
-H00816,65,E,Antalya,Sabah
-H00817,63,E,Uşak,Sabah
-H00818,39,E,Samsun,Sabah
-H00819,24,E,Kars,Öğleden Sonra
-H00820,77,K,Amasya,Farketmez
-H00821,38,E,Uşak,Öğleden Sonra
-H00822,38,E,Artvin,Sabah
-H00823,45,K,Aksaray,Sabah
-H00824,56,K,Muş,Farketmez
-H00825,34,E,Manisa,Farketmez
-H00826,64,E,Nevşehir,Öğleden Sonra
-H00827,53,K,Ağrı,Öğleden Sonra
-H00828,60,K,Trabzon,Farketmez
-H00829,33,K,Diyarbakır,Sabah
-H00830,65,K,Hatay,Öğleden Sonra
-H00831,18,K,Gümüşhane,Farketmez
-H00832,41,E,Kahramanmaraş,Sabah
-H00833,57,E,Iğdır,Sabah
-H00834,67,E,Şırnak,Farketmez
-H00835,73,E,Karaman,Öğleden Sonra
-H00836,79,K,Şanlıurfa,Sabah
-H00837,57,K,Afyonkarahisar,Farketmez
-H00838,54,E,Adana,Öğleden Sonra
-H00839,57,K,Malatya,Farketmez
-H00840,41,K,Konya,Sabah
-H00841,69,K,Burdur,Farketmez
-H00842,50,E,Balıkesir,Öğleden Sonra
-H00843,40,K,Malatya,Öğleden Sonra
-H00844,23,E,Çankırı,Sabah
-H00845,45,E,Kocaeli,Sabah
-H00846,29,E,Gümüşhane,Farketmez
-H00847,38,E,Kayseri,Sabah
-H00848,41,K,Adana,Farketmez
-H00849,63,K,Erzincan,Farketmez
-H00850,42,E,Kilis,Sabah
-H00851,42,E,Çorum,Öğleden Sonra
-H00852,41,K,Hatay,Öğleden Sonra
-H00853,57,K,Kütahya,Öğleden Sonra
-H00854,46,K,İstanbul,Sabah
-H00855,47,E,Bolu,Farketmez
-H00856,53,K,Antalya,Öğleden Sonra
-H00857,31,K,Rize,Öğleden Sonra
-H00858,54,E,Manisa,Farketmez
-H00859,24,K,Diyarbakır,Öğleden Sonra
-H00860,70,K,Amasya,Öğleden Sonra
-H00861,60,K,Balıkesir,Öğleden Sonra
-H00862,49,K,Muş,Sabah
-H00863,45,K,Malatya,Farketmez
-H00864,26,E,Ağrı,Öğleden Sonra
-H00865,57,E,Diyarbakır,Sabah
-H00866,43,K,Kütahya,Sabah
-H00867,64,E,Kastamonu,Öğleden Sonra
-H00868,44,K,Bitlis,Sabah
-H00869,30,E,Denizli,Sabah
-H00870,60,E,Adana,Öğleden Sonra
-H00871,74,E,Eskişehir,Sabah
-H00872,64,K,Gaziantep,Sabah
-H00873,18,E,Burdur,Öğleden Sonra
-H00874,18,E,Trabzon,Öğleden Sonra
-H00875,58,E,Erzincan,Öğleden Sonra
-H00876,39,E,Muğla,Sabah
-H00877,34,E,İstanbul,Sabah
-H00878,51,E,Şırnak,Sabah
-H00879,62,K,Bilecik,Farketmez
-H00880,68,E,Karaman,Öğleden Sonra
-H00881,69,K,Nevşehir,Farketmez
-H00882,43,E,Bayburt,Farketmez
-H00883,60,K,Trabzon,Öğleden Sonra
-H00884,33,K,Niğde,Farketmez
-H00885,69,K,Bursa,Öğleden Sonra
-H00886,52,K,Edirne,Sabah
-H00887,50,E,Bilecik,Farketmez
-H00888,39,E,Eskişehir,Farketmez
-H00889,61,E,Aydın,Sabah
-H00890,65,E,Batman,Öğleden Sonra
-H00891,18,E,Adıyaman,Farketmez
-H00892,36,E,Burdur,Öğleden Sonra
-H00893,60,K,Bolu,Farketmez
-H00894,65,K,Kastamonu,Farketmez
-H00895,72,E,Nevşehir,Farketmez
-H00896,23,E,Bartın,Farketmez
-H00897,37,E,Çorum,Farketmez
-H00898,49,E,Amasya,Öğleden Sonra
-H00899,59,K,Antalya,Farketmez
-H00900,37,E,İzmir,Öğleden Sonra
-H00901,78,E,Kırşehir,Öğleden Sonra
-H00902,51,E,Bitlis,Sabah
-H00903,78,E,Konya,Öğleden Sonra
-H00904,81,E,Karabük,Farketmez
-H00905,63,E,Şanlıurfa,Farketmez
-H00906,57,E,Artvin,Farketmez
-H00907,49,E,Çankırı,Farketmez
-H00908,41,K,Elazığ,Sabah
-H00909,55,K,Isparta,Sabah
-H00910,39,E,Antalya,Öğleden Sonra
-H00911,43,E,Van,Öğleden Sonra
-H00912,34,K,Ağrı,Sabah
-H00913,31,K,Trabzon,Farketmez
-H00914,63,E,Manisa,Sabah
-H00915,54,K,Kastamonu,Sabah
-H00916,36,E,Antalya,Sabah
-H00917,65,K,Gümüşhane,Farketmez
-H00918,23,K,Gaziantep,Öğleden Sonra
-H00919,35,K,Trabzon,Sabah
-H00920,30,K,Yalova,Sabah
-H00921,51,E,Kars,Öğleden Sonra
-H00922,70,E,Manisa,Öğleden Sonra
-H00923,47,E,Ardahan,Sabah
-H00924,66,K,Yozgat,Farketmez
-H00925,79,E,Kırklareli,Farketmez
-H00926,40,K,Tunceli,Sabah
-H00927,40,E,Kars,Öğleden Sonra
-H00928,59,E,Erzurum,Sabah
-H00929,34,K,Yalova,Öğleden Sonra
-H00930,46,E,Çankırı,Farketmez
-H00931,67,E,İstanbul,Öğleden Sonra
-H00932,50,E,Nevşehir,Farketmez
-H00933,73,K,Malatya,Farketmez
-H00934,53,K,Bayburt,Farketmez
-H00935,55,E,Van,Öğleden Sonra
-H00936,18,K,Batman,Sabah
-H00937,42,E,Batman,Sabah
-H00938,65,E,Bingöl,Sabah
-H00939,30,E,Sakarya,Öğleden Sonra
-H00940,69,E,İstanbul,Farketmez
-H00941,38,E,Antalya,Farketmez
-H00942,79,K,Trabzon,Sabah
-H00943,18,E,Aksaray,Öğleden Sonra
-H00944,47,E,Antalya,Sabah
-H00945,54,E,Şırnak,Öğleden Sonra
-H00946,56,K,Kocaeli,Farketmez
-H00947,50,E,Düzce,Sabah
-H00948,53,E,Artvin,Sabah
-H00949,36,K,Bartın,Sabah
-H00950,50,E,Bingöl,Sabah
-H00951,29,E,Samsun,Öğleden Sonra
-H00952,31,E,Adana,Sabah
-H00953,20,K,Konya,Farketmez
-H00954,41,K,Afyonkarahisar,Farketmez
-H00955,75,K,Manisa,Öğleden Sonra
-H00956,48,K,Bolu,Öğleden Sonra
-H00957,32,K,Ankara,Öğleden Sonra
-H00958,47,E,Tekirdağ,Farketmez
-H00959,26,E,Çankırı,Öğleden Sonra
-H00960,44,E,Kahramanmaraş,Sabah
-H00961,66,E,Afyonkarahisar,Sabah
-H00962,79,K,Çanakkale,Sabah
-H00963,45,K,Bursa,Öğleden Sonra
-H00964,24,K,Muş,Farketmez
-H00965,46,K,Yalova,Sabah
-H00966,68,K,Afyonkarahisar,Sabah
-H00967,40,E,Bursa,Farketmez
-H00968,31,E,Trabzon,Farketmez
-H00969,62,K,Kırklareli,Öğleden Sonra
-H00970,68,K,Zonguldak,Öğleden Sonra
-H00971,28,E,Bolu,Farketmez
-H00972,29,K,Kastamonu,Sabah
-H00973,51,K,İstanbul,Farketmez
-H00974,28,K,Kahramanmaraş,Farketmez
-H00975,39,E,Gaziantep,Farketmez
-H00976,52,E,Kütahya,Sabah
-H00977,72,K,Bartın,Farketmez
-H00978,47,E,Denizli,Sabah
-H00979,48,K,Mersin,Farketmez
-H00980,40,K,Tekirdağ,Öğleden Sonra
-H00981,47,K,Ankara,Öğleden Sonra
-H00982,52,E,Kocaeli,Öğleden Sonra
-H00983,46,K,Adıyaman,Sabah
-H00984,39,K,Kütahya,Öğleden Sonra
-H00985,80,E,Bingöl,Öğleden Sonra
-H00986,21,E,Erzincan,Sabah
-H00987,18,E,Nevşehir,Farketmez
-H00988,72,E,Sakarya,Farketmez
-H00989,55,K,Artvin,Sabah
-H00990,40,K,Sakarya,Farketmez
-H00991,25,E,Erzincan,Farketmez
-H00992,49,E,Kahramanmaraş,Farketmez
-H00993,72,K,Tunceli,Öğleden Sonra
-H00994,52,K,Rize,Öğleden Sonra
-H00995,60,E,Adıyaman,Farketmez
-H00996,51,K,Malatya,Farketmez
-H00997,21,K,Siirt,Farketmez
-H00998,43,K,Tunceli,Öğleden Sonra
-H00999,34,K,Batman,Farketmez
-H01000,26,K,Adıyaman,Farketmez
+H00001,45,E,Çanakkale,Sabah
+H00002,44,K,Kocaeli,Farketmez
+H00003,62,K,Ankara,Sabah
+H00004,56,K,İstanbul,Farketmez
+H00005,34,K,İstanbul,Öğleden Sonra
+H00006,30,K,Kahramanmaraş,Sabah
+H00007,42,K,Bursa,Öğleden Sonra
+H00008,32,K,Ankara,Sabah
+H00009,37,E,Ordu,Farketmez
+H00010,59,E,İstanbul,Öğleden Sonra
+H00011,59,E,İstanbul,Farketmez
+H00012,54,K,Ağrı,Sabah
+H00013,54,K,Tekirdağ,Öğleden Sonra
+H00014,18,E,İstanbul,Öğleden Sonra
+H00015,55,E,Konya,Farketmez
+H00016,61,K,İzmir,Sabah
+H00017,35,E,Mersin,Farketmez
+H00018,44,K,Kocaeli,Sabah
+H00019,48,E,Mersin,Sabah
+H00020,51,K,Şanlıurfa,Farketmez
+H00021,58,E,Mersin,Farketmez
+H00022,37,E,Antalya,Sabah
+H00023,47,E,Manisa,Öğleden Sonra
+H00024,69,E,Hatay,Sabah
+H00025,40,K,Tekirdağ,Sabah
+H00026,47,K,Muş,Öğleden Sonra
+H00027,33,E,İstanbul,Farketmez
+H00028,37,K,Kocaeli,Sabah
+H00029,38,E,Mardin,Öğleden Sonra
+H00030,28,K,Elazığ,Sabah
+H00031,18,E,Şırnak,Sabah
+H00032,59,K,Tekirdağ,Öğleden Sonra
+H00033,58,K,Artvin,Sabah
+H00034,30,K,İzmir,Öğleden Sonra
+H00035,86,E,Çanakkale,Sabah
+H00036,52,K,Ankara,Öğleden Sonra
+H00037,66,K,Antalya,Öğleden Sonra
+H00038,18,K,Denizli,Farketmez
+H00039,37,K,Konya,Öğleden Sonra
+H00040,52,E,İstanbul,Farketmez
+H00041,35,K,Gaziantep,Farketmez
+H00042,51,K,İzmir,Sabah
+H00043,69,K,Ankara,Sabah
+H00044,57,E,Ankara,Sabah
+H00045,44,K,Kütahya,Farketmez
+H00046,66,E,Çanakkale,Öğleden Sonra
+H00047,51,K,Kayseri,Öğleden Sonra
+H00048,37,E,İstanbul,Farketmez
+H00049,70,K,Ankara,Farketmez
+H00050,55,E,Niğde,Sabah
+H00051,47,E,Antalya,Sabah
+H00052,58,E,İstanbul,Sabah
+H00053,18,K,Amasya,Farketmez
+H00054,59,K,Şırnak,Sabah
+H00055,57,K,Tekirdağ,Sabah
+H00056,64,K,Isparta,Öğleden Sonra
+H00057,44,E,Diyarbakır,Farketmez
+H00058,77,E,Aydın,Öğleden Sonra
+H00059,48,K,Manisa,Sabah
+H00060,53,K,İstanbul,Farketmez
+H00061,65,K,Batman,Sabah
+H00062,37,K,Ankara,Sabah
+H00063,41,K,Zonguldak,Farketmez
+H00064,36,K,İstanbul,Sabah
+H00065,34,E,Van,Sabah
+H00066,35,E,Çanakkale,Öğleden Sonra
+H00067,64,E,Eskişehir,Sabah
+H00068,65,K,İstanbul,Farketmez
+H00069,54,K,İstanbul,Sabah
+H00070,47,E,Tokat,Sabah
+H00071,40,E,İzmir,Farketmez
+H00072,54,K,Kırşehir,Farketmez
+H00073,39,K,Denizli,Sabah
+H00074,71,K,Diyarbakır,Farketmez
+H00075,51,E,İstanbul,Öğleden Sonra
+H00076,62,K,Ankara,Öğleden Sonra
+H00077,49,E,Mardin,Farketmez
+H00078,43,E,Aydın,Öğleden Sonra
+H00079,30,K,Ankara,Farketmez
+H00080,41,K,İstanbul,Öğleden Sonra
+H00081,39,K,Afyonkarahisar,Öğleden Sonra
+H00082,42,K,Şanlıurfa,Sabah
+H00083,37,E,Muğla,Öğleden Sonra
+H00084,24,K,Van,Sabah
+H00085,78,K,Trabzon,Sabah
+H00086,18,K,Malatya,Öğleden Sonra
+H00087,51,K,Diyarbakır,Farketmez
+H00088,30,K,Mersin,Sabah
+H00089,55,E,Giresun,Sabah
+H00090,38,K,Adana,Sabah
+H00091,36,K,Batman,Öğleden Sonra
+H00092,55,E,Kars,Öğleden Sonra
+H00093,33,E,Yozgat,Sabah
+H00094,18,E,Balıkesir,Öğleden Sonra
+H00095,69,E,Kütahya,Öğleden Sonra
+H00096,52,E,İzmir,Farketmez
+H00097,74,K,Denizli,Farketmez
+H00098,71,E,Adana,Farketmez
+H00099,31,K,Hatay,Sabah
+H00100,18,E,İzmir,Farketmez
+H00101,63,E,İstanbul,Farketmez
+H00102,25,E,Gaziantep,Farketmez
+H00103,44,E,Kırklareli,Öğleden Sonra
+H00104,56,K,İzmir,Öğleden Sonra
+H00105,20,E,Edirne,Öğleden Sonra
+H00106,65,E,İstanbul,Öğleden Sonra
+H00107,38,K,Kayseri,Öğleden Sonra
+H00108,29,E,Ankara,Sabah
+H00109,41,K,Antalya,Sabah
+H00110,36,K,Karabük,Farketmez
+H00111,51,E,Trabzon,Farketmez
+H00112,42,K,Konya,Öğleden Sonra
+H00113,34,K,Şanlıurfa,Sabah
+H00114,47,E,Bursa,Farketmez
+H00115,42,K,Şanlıurfa,Sabah
+H00116,46,E,Antalya,Öğleden Sonra
+H00117,22,E,Aksaray,Öğleden Sonra
+H00118,18,E,Samsun,Farketmez
+H00119,38,E,İstanbul,Sabah
+H00120,50,E,Kahramanmaraş,Farketmez
+H00121,34,E,Ankara,Öğleden Sonra
+H00122,48,K,Diyarbakır,Öğleden Sonra
+H00123,52,K,Bursa,Farketmez
+H00124,43,K,Konya,Sabah
+H00125,34,E,İstanbul,Sabah
+H00126,55,E,Mersin,Farketmez
+H00127,50,E,İstanbul,Öğleden Sonra
+H00128,46,E,Manisa,Öğleden Sonra
+H00129,20,K,İstanbul,Öğleden Sonra
+H00130,40,E,İstanbul,Öğleden Sonra
+H00131,34,E,Kütahya,Öğleden Sonra
+H00132,69,K,Yalova,Farketmez
+H00133,64,K,Ankara,Öğleden Sonra
+H00134,50,K,Tekirdağ,Sabah
+H00135,63,K,İstanbul,Öğleden Sonra
+H00136,52,E,Diyarbakır,Öğleden Sonra
+H00137,47,K,Manisa,Sabah
+H00138,54,E,Bursa,Sabah
+H00139,52,K,Aksaray,Sabah
+H00140,23,K,İzmir,Sabah
+H00141,65,K,İstanbul,Öğleden Sonra
+H00142,65,E,Aydın,Farketmez
+H00143,73,K,Batman,Sabah
+H00144,41,K,Van,Farketmez
+H00145,28,E,Zonguldak,Sabah
+H00146,18,K,İzmir,Farketmez
+H00147,48,E,Sinop,Farketmez
+H00148,73,K,Nevşehir,Farketmez
+H00149,50,E,Kayseri,Sabah
+H00150,32,E,Adana,Öğleden Sonra
+H00151,51,E,İzmir,Öğleden Sonra
+H00152,40,K,İstanbul,Farketmez
+H00153,23,E,İstanbul,Farketmez
+H00154,44,E,Gaziantep,Sabah
+H00155,51,E,Çanakkale,Öğleden Sonra
+H00156,41,E,Gaziantep,Öğleden Sonra
+H00157,53,K,Hakkari,Öğleden Sonra
+H00158,38,E,Diyarbakır,Farketmez
+H00159,43,K,İstanbul,Sabah
+H00160,34,K,Çanakkale,Öğleden Sonra
+H00161,18,E,Kastamonu,Öğleden Sonra
+H00162,49,E,Muş,Sabah
+H00163,42,K,Erzurum,Farketmez
+H00164,64,E,İstanbul,Farketmez
+H00165,18,E,Gümüşhane,Öğleden Sonra
+H00166,90,E,Erzurum,Sabah
+H00167,55,K,Manisa,Farketmez
+H00168,55,K,Bitlis,Farketmez
+H00169,20,E,Yalova,Sabah
+H00170,50,E,Bursa,Sabah
+H00171,38,K,Diyarbakır,Sabah
+H00172,72,E,Konya,Sabah
+H00173,29,K,Tekirdağ,Farketmez
+H00174,25,E,İstanbul,Öğleden Sonra
+H00175,23,E,Zonguldak,Öğleden Sonra
+H00176,84,K,Sakarya,Öğleden Sonra
+H00177,25,K,Antalya,Farketmez
+H00178,48,E,Ankara,Sabah
+H00179,68,K,Mardin,Öğleden Sonra
+H00180,67,E,Şanlıurfa,Öğleden Sonra
+H00181,80,E,İstanbul,Sabah
+H00182,18,K,Aksaray,Sabah
+H00183,38,K,Aydın,Sabah
+H00184,38,K,Aydın,Öğleden Sonra
+H00185,25,E,Adıyaman,Öğleden Sonra
+H00186,54,E,Konya,Öğleden Sonra
+H00187,58,E,Muğla,Farketmez
+H00188,52,K,İstanbul,Farketmez
+H00189,49,E,Sakarya,Sabah
+H00190,57,K,Aydın,Öğleden Sonra
+H00191,21,E,İstanbul,Öğleden Sonra
+H00192,29,E,Konya,Öğleden Sonra
+H00193,27,K,İzmir,Öğleden Sonra
+H00194,47,E,İzmir,Sabah
+H00195,83,K,Düzce,Farketmez
+H00196,71,E,İstanbul,Sabah
+H00197,23,E,Balıkesir,Farketmez
+H00198,52,E,İzmir,Öğleden Sonra
+H00199,66,E,Gaziantep,Farketmez
+H00200,43,K,Sivas,Öğleden Sonra
+H00201,30,E,Rize,Farketmez
+H00202,57,K,İstanbul,Öğleden Sonra
+H00203,47,E,Tekirdağ,Sabah
+H00204,55,E,İstanbul,Sabah
+H00205,23,E,İzmir,Sabah
+H00206,44,K,Diyarbakır,Sabah
+H00207,63,E,Antalya,Farketmez
+H00208,39,K,Konya,Öğleden Sonra
+H00209,27,K,Bursa,Sabah
+H00210,40,E,Zonguldak,Farketmez
+H00211,57,E,İstanbul,Öğleden Sonra
+H00212,30,E,Samsun,Öğleden Sonra
+H00213,48,E,Bitlis,Farketmez
+H00214,69,K,Tekirdağ,Öğleden Sonra
+H00215,52,E,Van,Farketmez
+H00216,18,E,Sakarya,Öğleden Sonra
+H00217,42,E,Tekirdağ,Öğleden Sonra
+H00218,18,E,Gaziantep,Farketmez
+H00219,48,E,Tekirdağ,Farketmez
+H00220,31,K,İstanbul,Sabah
+H00221,58,E,Manisa,Farketmez
+H00222,33,E,Mersin,Farketmez
+H00223,54,K,İstanbul,Sabah
+H00224,23,K,İstanbul,Farketmez
+H00225,43,E,Ankara,Öğleden Sonra
+H00226,54,K,Konya,Öğleden Sonra
+H00227,78,K,İstanbul,Öğleden Sonra
+H00228,18,E,İzmir,Öğleden Sonra
+H00229,27,E,Karaman,Farketmez
+H00230,20,E,Tekirdağ,Sabah
+H00231,38,E,Düzce,Farketmez
+H00232,39,K,İstanbul,Sabah
+H00233,49,K,İstanbul,Farketmez
+H00234,21,E,Şanlıurfa,Sabah
+H00235,44,E,Isparta,Sabah
+H00236,52,K,İstanbul,Farketmez
+H00237,43,K,Ankara,Öğleden Sonra
+H00238,37,K,İstanbul,Farketmez
+H00239,59,E,İstanbul,Farketmez
+H00240,62,K,Şanlıurfa,Öğleden Sonra
+H00241,68,K,Ankara,Öğleden Sonra
+H00242,32,E,Kars,Öğleden Sonra
+H00243,40,E,Burdur,Öğleden Sonra
+H00244,30,E,Ankara,Öğleden Sonra
+H00245,27,E,Adana,Farketmez
+H00246,37,E,Diyarbakır,Farketmez
+H00247,67,K,Şanlıurfa,Farketmez
+H00248,25,E,Samsun,Öğleden Sonra
+H00249,49,E,Bursa,Sabah
+H00250,35,E,Kocaeli,Farketmez
+H00251,50,K,İzmir,Farketmez
+H00252,21,K,Erzurum,Öğleden Sonra
+H00253,63,K,Ankara,Öğleden Sonra
+H00254,50,E,Manisa,Sabah
+H00255,56,E,İstanbul,Öğleden Sonra
+H00256,75,K,Denizli,Öğleden Sonra
+H00257,61,E,Ordu,Öğleden Sonra
+H00258,44,K,Antalya,Sabah
+H00259,64,E,Şırnak,Farketmez
+H00260,26,E,Ankara,Öğleden Sonra
+H00261,68,E,Hatay,Farketmez
+H00262,49,E,İstanbul,Farketmez
+H00263,55,K,İstanbul,Farketmez
+H00264,44,E,Şanlıurfa,Sabah
+H00265,33,E,Şanlıurfa,Öğleden Sonra
+H00266,28,E,Ankara,Sabah
+H00267,61,E,Ankara,Sabah
+H00268,42,K,Mersin,Öğleden Sonra
+H00269,34,E,İzmir,Farketmez
+H00270,22,K,Trabzon,Farketmez
+H00271,63,E,Yozgat,Öğleden Sonra
+H00272,58,K,Kocaeli,Sabah
+H00273,18,E,Ankara,Farketmez
+H00274,62,E,İstanbul,Farketmez
+H00275,36,K,Şırnak,Öğleden Sonra
+H00276,60,K,Kayseri,Farketmez
+H00277,18,K,Muğla,Sabah
+H00278,18,K,Muğla,Sabah
+H00279,73,K,İstanbul,Sabah
+H00280,59,E,Mardin,Farketmez
+H00281,81,K,Kilis,Farketmez
+H00282,48,E,Nevşehir,Sabah
+H00283,45,K,Hatay,Sabah
+H00284,44,E,Adana,Öğleden Sonra
+H00285,73,K,Manisa,Öğleden Sonra
+H00286,56,E,Mardin,Farketmez
+H00287,31,K,Zonguldak,Sabah
+H00288,37,E,İstanbul,Sabah
+H00289,65,E,İstanbul,Sabah
+H00290,54,E,Konya,Öğleden Sonra
+H00291,53,K,Ankara,Öğleden Sonra
+H00292,50,E,Mersin,Farketmez
+H00293,29,E,Ankara,Farketmez
+H00294,43,K,Sivas,Farketmez
+H00295,62,K,İstanbul,Sabah
+H00296,32,E,Gaziantep,Öğleden Sonra
+H00297,25,E,İstanbul,Farketmez
+H00298,63,E,Isparta,Sabah
+H00299,40,K,Samsun,Sabah
+H00300,29,E,Ankara,Farketmez
+H00301,41,K,İstanbul,Farketmez
+H00302,53,E,Kırşehir,Öğleden Sonra
+H00303,32,E,Tekirdağ,Farketmez
+H00304,67,K,Şırnak,Farketmez
+H00305,44,K,Aydın,Öğleden Sonra
+H00306,54,K,Siirt,Öğleden Sonra
+H00307,56,E,İstanbul,Öğleden Sonra
+H00308,34,K,İzmir,Farketmez
+H00309,53,K,Diyarbakır,Öğleden Sonra
+H00310,35,E,Giresun,Sabah
+H00311,62,E,Ankara,Farketmez
+H00312,31,K,Ankara,Farketmez
+H00313,51,E,Aydın,Öğleden Sonra
+H00314,64,E,Mardin,Farketmez
+H00315,18,K,Aydın,Farketmez
+H00316,27,K,Kocaeli,Öğleden Sonra
+H00317,30,E,İstanbul,Sabah
+H00318,53,K,Gaziantep,Sabah
+H00319,42,E,İstanbul,Öğleden Sonra
+H00320,72,K,Bursa,Farketmez
+H00321,58,K,Kahramanmaraş,Öğleden Sonra
+H00322,51,E,Gaziantep,Sabah
+H00323,29,K,Mersin,Farketmez
+H00324,47,K,İstanbul,Farketmez
+H00325,49,K,İstanbul,Öğleden Sonra
+H00326,41,K,Tekirdağ,Farketmez
+H00327,31,E,Edirne,Öğleden Sonra
+H00328,54,K,Batman,Sabah
+H00329,54,E,Ankara,Sabah
+H00330,25,K,İstanbul,Öğleden Sonra
+H00331,30,E,Manisa,Sabah
+H00332,44,E,Muğla,Sabah
+H00333,39,K,Şanlıurfa,Öğleden Sonra
+H00334,46,E,Kütahya,Farketmez
+H00335,52,K,Denizli,Sabah
+H00336,36,K,Kahramanmaraş,Farketmez
+H00337,84,E,İstanbul,Farketmez
+H00338,66,E,Kocaeli,Farketmez
+H00339,18,E,Tekirdağ,Farketmez
+H00340,18,E,Antalya,Sabah
+H00341,23,E,İzmir,Öğleden Sonra
+H00342,52,K,Eskişehir,Öğleden Sonra
+H00343,63,E,Ankara,Sabah
+H00344,51,E,İstanbul,Farketmez
+H00345,74,K,İstanbul,Farketmez
+H00346,39,K,Gaziantep,Öğleden Sonra
+H00347,18,E,Ankara,Öğleden Sonra
+H00348,47,K,İstanbul,Sabah
+H00349,73,E,İstanbul,Farketmez
+H00350,53,K,Hatay,Öğleden Sonra
+H00351,25,K,Muğla,Farketmez
+H00352,66,E,Ankara,Sabah
+H00353,31,E,Kütahya,Farketmez
+H00354,41,K,Gaziantep,Farketmez
+H00355,27,E,Şırnak,Farketmez
+H00356,18,E,Antalya,Farketmez
+H00357,61,E,Kastamonu,Öğleden Sonra
+H00358,41,K,Kırşehir,Farketmez
+H00359,85,K,Kastamonu,Öğleden Sonra
+H00360,46,E,Adana,Öğleden Sonra
+H00361,52,E,Bitlis,Sabah
+H00362,58,K,Ankara,Sabah
+H00363,26,K,Kayseri,Farketmez
+H00364,46,K,İzmir,Sabah
+H00365,64,K,Konya,Sabah
+H00366,74,E,Hatay,Farketmez
+H00367,48,E,Manisa,Öğleden Sonra
+H00368,65,K,İstanbul,Öğleden Sonra
+H00369,76,K,Hatay,Farketmez
+H00370,41,E,İstanbul,Öğleden Sonra
+H00371,51,E,Batman,Sabah
+H00372,27,K,Tekirdağ,Sabah
+H00373,25,K,Konya,Farketmez
+H00374,20,K,Diyarbakır,Sabah
+H00375,42,K,Samsun,Sabah
+H00376,84,K,Sakarya,Öğleden Sonra
+H00377,63,E,İstanbul,Sabah
+H00378,40,E,Osmaniye,Öğleden Sonra
+H00379,49,K,Samsun,Farketmez
+H00380,62,E,Muş,Sabah
+H00381,84,E,Konya,Sabah
+H00382,56,E,İstanbul,Sabah
+H00383,50,K,Samsun,Farketmez
+H00384,45,E,Ankara,Öğleden Sonra
+H00385,48,K,İstanbul,Farketmez
+H00386,56,E,Ankara,Öğleden Sonra
+H00387,44,K,Konya,Öğleden Sonra
+H00388,45,E,Adana,Öğleden Sonra
+H00389,48,K,İstanbul,Öğleden Sonra
+H00390,65,K,Karaman,Farketmez
+H00391,18,K,Mersin,Öğleden Sonra
+H00392,45,K,İzmir,Öğleden Sonra
+H00393,47,K,Gaziantep,Farketmez
+H00394,50,K,Mardin,Farketmez
+H00395,47,E,İstanbul,Farketmez
+H00396,38,K,Samsun,Farketmez
+H00397,21,K,Ordu,Sabah
+H00398,53,E,Afyonkarahisar,Sabah
+H00399,58,K,Eskişehir,Öğleden Sonra
+H00400,50,E,Osmaniye,Farketmez
+H00401,42,K,Diyarbakır,Sabah
+H00402,48,E,Diyarbakır,Öğleden Sonra
+H00403,31,E,Şanlıurfa,Öğleden Sonra
+H00404,54,E,Şırnak,Öğleden Sonra
+H00405,41,E,Niğde,Farketmez
+H00406,32,E,Ankara,Farketmez
+H00407,58,E,Eskişehir,Sabah
+H00408,47,E,Kayseri,Öğleden Sonra
+H00409,22,K,Kocaeli,Öğleden Sonra
+H00410,56,E,Afyonkarahisar,Öğleden Sonra
+H00411,33,K,Ankara,Farketmez
+H00412,35,E,Hatay,Farketmez
+H00413,29,K,Siirt,Farketmez
+H00414,18,E,Afyonkarahisar,Sabah
+H00415,49,E,Mersin,Farketmez
+H00416,71,K,İzmir,Farketmez
+H00417,31,E,Kahramanmaraş,Farketmez
+H00418,52,K,İstanbul,Öğleden Sonra
+H00419,42,K,Adana,Sabah
+H00420,60,E,İstanbul,Farketmez
+H00421,69,E,Bursa,Farketmez
+H00422,67,E,Kocaeli,Öğleden Sonra
+H00423,50,K,İstanbul,Farketmez
+H00424,56,E,Düzce,Farketmez
+H00425,90,E,Konya,Farketmez
+H00426,37,E,Tunceli,Sabah
+H00427,38,K,Muş,Farketmez
+H00428,18,K,Antalya,Sabah
+H00429,50,E,Adana,Farketmez
+H00430,35,E,İstanbul,Farketmez
+H00431,71,K,Erzurum,Farketmez
+H00432,73,E,İstanbul,Öğleden Sonra
+H00433,50,E,Kastamonu,Öğleden Sonra
+H00434,41,E,Kocaeli,Öğleden Sonra
+H00435,69,K,Kahramanmaraş,Sabah
+H00436,70,E,İstanbul,Sabah
+H00437,57,E,Aydın,Öğleden Sonra
+H00438,29,K,Gaziantep,Farketmez
+H00439,73,E,Bolu,Farketmez
+H00440,27,E,Antalya,Öğleden Sonra
+H00441,41,K,İzmir,Farketmez
+H00442,42,K,Balıkesir,Farketmez
+H00443,43,K,Sakarya,Sabah
+H00444,24,K,Ağrı,Farketmez
+H00445,49,K,Kahramanmaraş,Öğleden Sonra
+H00446,34,K,İstanbul,Farketmez
+H00447,24,E,İstanbul,Farketmez
+H00448,40,E,Elazığ,Sabah
+H00449,43,E,İstanbul,Sabah
+H00450,38,E,İzmir,Öğleden Sonra
+H00451,57,E,Bartın,Sabah
+H00452,36,E,İstanbul,Sabah
+H00453,39,E,İstanbul,Sabah
+H00454,64,K,Amasya,Öğleden Sonra
+H00455,59,K,Rize,Farketmez
+H00456,34,E,Bitlis,Sabah
+H00457,27,E,Tokat,Öğleden Sonra
+H00458,47,K,Ankara,Öğleden Sonra
+H00459,18,K,İstanbul,Sabah
+H00460,45,K,Diyarbakır,Farketmez
+H00461,65,E,Diyarbakır,Sabah
+H00462,30,K,İstanbul,Öğleden Sonra
+H00463,43,E,Ağrı,Sabah
+H00464,18,K,Hatay,Öğleden Sonra
+H00465,65,E,Sakarya,Farketmez
+H00466,56,K,Antalya,Sabah
+H00467,23,E,İstanbul,Öğleden Sonra
+H00468,66,K,Burdur,Farketmez
+H00469,43,K,Antalya,Öğleden Sonra
+H00470,50,E,İstanbul,Sabah
+H00471,31,E,Van,Öğleden Sonra
+H00472,34,K,Mersin,Farketmez
+H00473,46,E,İstanbul,Farketmez
+H00474,33,E,Konya,Öğleden Sonra
+H00475,44,E,Kocaeli,Öğleden Sonra
+H00476,47,E,Nevşehir,Farketmez
+H00477,64,E,Diyarbakır,Farketmez
+H00478,30,K,Konya,Farketmez
+H00479,26,E,Antalya,Farketmez
+H00480,50,K,Adıyaman,Farketmez
+H00481,50,E,İstanbul,Öğleden Sonra
+H00482,49,K,İstanbul,Farketmez
+H00483,77,K,Konya,Farketmez
+H00484,30,K,İstanbul,Farketmez
+H00485,31,K,İstanbul,Farketmez
+H00486,49,E,İstanbul,Farketmez
+H00487,51,E,İzmir,Sabah
+H00488,20,K,Diyarbakır,Öğleden Sonra
+H00489,54,E,Mardin,Farketmez
+H00490,90,K,Kocaeli,Öğleden Sonra
+H00491,41,E,Edirne,Farketmez
+H00492,61,E,Şanlıurfa,Öğleden Sonra
+H00493,65,K,Edirne,Öğleden Sonra
+H00494,18,K,Giresun,Öğleden Sonra
+H00495,31,K,Bursa,Farketmez
+H00496,24,E,Van,Farketmez
+H00497,46,K,Çanakkale,Farketmez
+H00498,55,K,İzmir,Sabah
+H00499,59,E,Ankara,Sabah
+H00500,56,K,Batman,Sabah
+H00501,18,E,İstanbul,Sabah
+H00502,69,E,Eskişehir,Farketmez
+H00503,74,K,İstanbul,Farketmez
+H00504,58,K,Şanlıurfa,Sabah
+H00505,19,K,Düzce,Öğleden Sonra
+H00506,63,E,Bilecik,Farketmez
+H00507,85,K,Adana,Farketmez
+H00508,38,K,Van,Öğleden Sonra
+H00509,36,E,Trabzon,Sabah
+H00510,90,E,Diyarbakır,Sabah
+H00511,34,E,Konya,Sabah
+H00512,71,E,Muş,Farketmez
+H00513,42,E,Sakarya,Farketmez
+H00514,37,E,Ankara,Farketmez
+H00515,87,E,Gaziantep,Sabah
+H00516,74,K,Denizli,Sabah
+H00517,34,E,Erzurum,Farketmez
+H00518,51,K,Denizli,Öğleden Sonra
+H00519,45,K,İstanbul,Sabah
+H00520,41,E,Kocaeli,Farketmez
+H00521,50,E,Hatay,Sabah
+H00522,21,K,Kırıkkale,Öğleden Sonra
+H00523,63,E,İstanbul,Farketmez
+H00524,70,E,Kahramanmaraş,Farketmez
+H00525,60,K,İstanbul,Farketmez
+H00526,21,E,Ankara,Farketmez
+H00527,71,K,İstanbul,Sabah
+H00528,68,K,Gaziantep,Farketmez
+H00529,23,E,Ankara,Farketmez
+H00530,56,E,Ordu,Öğleden Sonra
+H00531,59,K,İstanbul,Farketmez
+H00532,60,E,Kütahya,Öğleden Sonra
+H00533,47,K,İstanbul,Sabah
+H00534,48,E,Gaziantep,Sabah
+H00535,41,K,Kilis,Öğleden Sonra
+H00536,45,K,Edirne,Sabah
+H00537,50,E,Isparta,Öğleden Sonra
+H00538,18,E,Tekirdağ,Öğleden Sonra
+H00539,29,K,Kayseri,Öğleden Sonra
+H00540,65,K,Balıkesir,Farketmez
+H00541,40,K,Samsun,Sabah
+H00542,53,E,İstanbul,Farketmez
+H00543,27,K,Çorum,Öğleden Sonra
+H00544,41,K,Diyarbakır,Farketmez
+H00545,47,E,İzmir,Sabah
+H00546,43,K,Bursa,Sabah
+H00547,32,K,Çanakkale,Sabah
+H00548,37,E,İstanbul,Farketmez
+H00549,54,K,Antalya,Öğleden Sonra
+H00550,80,K,Rize,Farketmez
+H00551,27,E,Bursa,Sabah
+H00552,37,K,İstanbul,Öğleden Sonra
+H00553,85,K,İzmir,Öğleden Sonra
+H00554,62,E,Ağrı,Öğleden Sonra
+H00555,71,E,Konya,Öğleden Sonra
+H00556,38,K,Erzincan,Sabah
+H00557,48,K,Erzincan,Farketmez
+H00558,28,K,Ordu,Sabah
+H00559,18,K,Mersin,Öğleden Sonra
+H00560,30,K,Gaziantep,Sabah
+H00561,76,K,İstanbul,Sabah
+H00562,32,K,Diyarbakır,Farketmez
+H00563,43,K,Bingöl,Farketmez
+H00564,44,K,İstanbul,Öğleden Sonra
+H00565,35,K,Yozgat,Farketmez
+H00566,82,K,Manisa,Öğleden Sonra
+H00567,70,K,Mersin,Sabah
+H00568,34,E,Mardin,Öğleden Sonra
+H00569,23,E,Denizli,Farketmez
+H00570,52,E,İstanbul,Farketmez
+H00571,18,K,Hatay,Öğleden Sonra
+H00572,53,K,İstanbul,Sabah
+H00573,47,E,Elazığ,Sabah
+H00574,44,E,Bursa,Farketmez
+H00575,57,E,Denizli,Öğleden Sonra
+H00576,30,E,İstanbul,Farketmez
+H00577,50,E,Bilecik,Farketmez
+H00578,37,K,İstanbul,Sabah
+H00579,71,K,İstanbul,Farketmez
+H00580,38,K,Ankara,Sabah
+H00581,67,E,Ankara,Farketmez
+H00582,48,E,Kayseri,Sabah
+H00583,69,K,Adana,Farketmez
+H00584,48,E,İstanbul,Öğleden Sonra
+H00585,78,E,Ordu,Sabah
+H00586,50,K,Şanlıurfa,Farketmez
+H00587,54,E,Rize,Öğleden Sonra
+H00588,56,E,Ankara,Öğleden Sonra
+H00589,35,K,Erzincan,Sabah
+H00590,50,K,Ankara,Öğleden Sonra
+H00591,33,K,Konya,Sabah
+H00592,60,E,Siirt,Farketmez
+H00593,52,K,Şanlıurfa,Sabah
+H00594,26,K,Bursa,Farketmez
+H00595,62,K,Van,Farketmez
+H00596,34,E,Şanlıurfa,Farketmez
+H00597,41,E,Adana,Sabah
+H00598,38,K,Manisa,Farketmez
+H00599,64,E,Aydın,Sabah
+H00600,18,E,Kocaeli,Farketmez
+H00601,33,K,Muş,Farketmez
+H00602,72,K,İstanbul,Öğleden Sonra
+H00603,64,K,Gaziantep,Farketmez
+H00604,53,E,Şırnak,Öğleden Sonra
+H00605,60,E,İstanbul,Öğleden Sonra
+H00606,50,E,İstanbul,Farketmez
+H00607,33,E,Nevşehir,Farketmez
+H00608,38,K,Ankara,Sabah
+H00609,25,K,Manisa,Öğleden Sonra
+H00610,67,E,Ankara,Sabah
+H00611,64,E,Ankara,Sabah
+H00612,41,K,İstanbul,Farketmez
+H00613,31,K,Ankara,Farketmez
+H00614,41,K,İzmir,Öğleden Sonra
+H00615,49,E,Mersin,Sabah
+H00616,45,K,İstanbul,Sabah
+H00617,43,E,Erzincan,Öğleden Sonra
+H00618,37,K,Ankara,Öğleden Sonra
+H00619,45,K,Hatay,Sabah
+H00620,61,E,İzmir,Sabah
+H00621,38,K,Aksaray,Öğleden Sonra
+H00622,49,E,Ordu,Öğleden Sonra
+H00623,30,K,Erzincan,Farketmez
+H00624,54,K,İstanbul,Sabah
+H00625,90,E,Malatya,Farketmez
+H00626,37,E,Şırnak,Sabah
+H00627,41,E,Hatay,Farketmez
+H00628,59,K,İzmir,Farketmez
+H00629,59,K,Bayburt,Öğleden Sonra
+H00630,73,K,İstanbul,Öğleden Sonra
+H00631,50,E,Kocaeli,Sabah
+H00632,41,E,Çanakkale,Farketmez
+H00633,57,E,Ankara,Farketmez
+H00634,62,E,İstanbul,Farketmez
+H00635,18,E,İstanbul,Öğleden Sonra
+H00636,45,K,Ankara,Sabah
+H00637,38,K,İstanbul,Farketmez
+H00638,34,E,Batman,Öğleden Sonra
+H00639,65,K,Ankara,Sabah
+H00640,43,K,İstanbul,Öğleden Sonra
+H00641,22,K,Gaziantep,Sabah
+H00642,53,E,Ankara,Öğleden Sonra
+H00643,53,K,Giresun,Öğleden Sonra
+H00644,44,E,Muğla,Farketmez
+H00645,28,E,Konya,Öğleden Sonra
+H00646,49,E,Ankara,Sabah
+H00647,50,E,Kayseri,Farketmez
+H00648,39,K,Van,Farketmez
+H00649,47,K,Gaziantep,Öğleden Sonra
+H00650,58,E,Bursa,Öğleden Sonra
+H00651,40,E,Mersin,Farketmez
+H00652,39,K,İstanbul,Öğleden Sonra
+H00653,27,K,Diyarbakır,Farketmez
+H00654,64,K,İstanbul,Farketmez
+H00655,53,E,Ankara,Farketmez
+H00656,61,E,İstanbul,Farketmez
+H00657,40,E,İzmir,Öğleden Sonra
+H00658,63,E,Siirt,Farketmez
+H00659,59,E,Uşak,Farketmez
+H00660,69,K,Kocaeli,Öğleden Sonra
+H00661,58,K,Hatay,Sabah
+H00662,57,E,İstanbul,Sabah
+H00663,31,E,İzmir,Farketmez
+H00664,39,K,İstanbul,Öğleden Sonra
+H00665,44,E,İzmir,Öğleden Sonra
+H00666,58,K,İstanbul,Sabah
+H00667,64,E,İstanbul,Öğleden Sonra
+H00668,18,E,Konya,Öğleden Sonra
+H00669,40,K,Nevşehir,Sabah
+H00670,48,E,Adıyaman,Sabah
+H00671,37,E,İstanbul,Öğleden Sonra
+H00672,45,K,İstanbul,Öğleden Sonra
+H00673,52,E,İstanbul,Sabah
+H00674,18,E,İstanbul,Öğleden Sonra
+H00675,73,K,Elazığ,Sabah
+H00676,66,E,Denizli,Sabah
+H00677,18,K,Bursa,Farketmez
+H00678,67,E,Tekirdağ,Farketmez
+H00679,40,K,Muğla,Sabah
+H00680,39,K,İstanbul,Farketmez
+H00681,43,E,Iğdır,Öğleden Sonra
+H00682,68,E,İstanbul,Farketmez
+H00683,73,K,Antalya,Öğleden Sonra
+H00684,45,K,Osmaniye,Farketmez
+H00685,71,K,Antalya,Öğleden Sonra
+H00686,71,K,Kahramanmaraş,Farketmez
+H00687,40,E,İzmir,Öğleden Sonra
+H00688,53,E,Ankara,Sabah
+H00689,24,E,İstanbul,Öğleden Sonra
+H00690,63,E,İstanbul,Farketmez
+H00691,85,E,Sinop,Farketmez
+H00692,72,E,Bursa,Öğleden Sonra
+H00693,56,E,Sakarya,Öğleden Sonra
+H00694,29,K,İstanbul,Öğleden Sonra
+H00695,56,K,Ağrı,Farketmez
+H00696,18,E,Adana,Sabah
+H00697,46,E,Bursa,Farketmez
+H00698,47,K,Trabzon,Öğleden Sonra
+H00699,68,E,Ankara,Öğleden Sonra
+H00700,80,E,Ankara,Farketmez
+H00701,55,E,İzmir,Farketmez
+H00702,41,K,İstanbul,Sabah
+H00703,47,E,Ankara,Farketmez
+H00704,46,K,İstanbul,Öğleden Sonra
+H00705,73,K,Osmaniye,Öğleden Sonra
+H00706,49,K,İstanbul,Sabah
+H00707,27,K,Ankara,Öğleden Sonra
+H00708,65,E,Antalya,Sabah
+H00709,31,K,İstanbul,Sabah
+H00710,27,K,İstanbul,Farketmez
+H00711,53,E,İzmir,Öğleden Sonra
+H00712,74,K,Ankara,Sabah
+H00713,53,E,Gümüşhane,Öğleden Sonra
+H00714,54,E,Muş,Sabah
+H00715,46,E,Muğla,Farketmez
+H00716,54,K,Siirt,Farketmez
+H00717,55,K,Manisa,Öğleden Sonra
+H00718,39,K,Muğla,Sabah
+H00719,39,E,İzmir,Sabah
+H00720,47,K,Kilis,Öğleden Sonra
+H00721,70,E,Hatay,Farketmez
+H00722,72,K,Kahramanmaraş,Sabah
+H00723,53,E,Bursa,Sabah
+H00724,48,E,İstanbul,Farketmez
+H00725,40,E,Konya,Sabah
+H00726,19,K,Diyarbakır,Öğleden Sonra
+H00727,81,K,İstanbul,Öğleden Sonra
+H00728,65,K,Erzurum,Öğleden Sonra
+H00729,43,K,Çanakkale,Öğleden Sonra
+H00730,18,K,İstanbul,Farketmez
+H00731,71,K,Ankara,Farketmez
+H00732,56,K,Konya,Sabah
+H00733,31,E,Aydın,Sabah
+H00734,47,E,Malatya,Sabah
+H00735,48,E,Diyarbakır,Sabah
+H00736,43,E,Konya,Farketmez
+H00737,33,E,Ankara,Farketmez
+H00738,33,K,Hatay,Öğleden Sonra
+H00739,52,K,Bursa,Farketmez
+H00740,18,K,Ağrı,Sabah
+H00741,48,E,Uşak,Sabah
+H00742,66,K,İstanbul,Farketmez
+H00743,46,E,Çorum,Farketmez
+H00744,29,E,Diyarbakır,Sabah
+H00745,39,K,Balıkesir,Farketmez
+H00746,43,K,Karaman,Sabah
+H00747,71,E,Gaziantep,Farketmez
+H00748,23,E,Adana,Sabah
+H00749,39,K,İstanbul,Farketmez
+H00750,76,E,Düzce,Sabah
+H00751,45,K,Antalya,Öğleden Sonra
+H00752,26,K,Bursa,Öğleden Sonra
+H00753,30,K,Aksaray,Sabah
+H00754,27,E,Siirt,Farketmez
+H00755,43,K,İstanbul,Sabah
+H00756,58,K,Konya,Sabah
+H00757,59,E,Konya,Öğleden Sonra
+H00758,50,E,Bartın,Sabah
+H00759,29,E,Ankara,Farketmez
+H00760,37,K,İstanbul,Sabah
+H00761,48,E,Van,Öğleden Sonra
+H00762,60,E,Eskişehir,Öğleden Sonra
+H00763,51,K,Muğla,Farketmez
+H00764,88,K,Aydın,Sabah
+H00765,33,K,İstanbul,Sabah
+H00766,52,E,Erzurum,Öğleden Sonra
+H00767,51,E,Sakarya,Farketmez
+H00768,41,K,Bursa,Öğleden Sonra
+H00769,63,E,Mersin,Sabah
+H00770,69,E,Denizli,Sabah
+H00771,64,E,İstanbul,Farketmez
+H00772,50,K,Ankara,Sabah
+H00773,50,K,Ankara,Sabah
+H00774,38,K,Burdur,Öğleden Sonra
+H00775,30,K,İstanbul,Öğleden Sonra
+H00776,64,K,Adana,Sabah
+H00777,55,K,Ankara,Öğleden Sonra
+H00778,70,K,Afyonkarahisar,Öğleden Sonra
+H00779,84,E,Sakarya,Öğleden Sonra
+H00780,59,E,Adıyaman,Farketmez
+H00781,33,K,Diyarbakır,Öğleden Sonra
+H00782,54,K,Afyonkarahisar,Farketmez
+H00783,29,E,İstanbul,Farketmez
+H00784,31,E,Ankara,Öğleden Sonra
+H00785,34,K,İzmir,Farketmez
+H00786,59,K,Osmaniye,Farketmez
+H00787,34,E,Gaziantep,Farketmez
+H00788,64,E,Mersin,Sabah
+H00789,70,K,Şanlıurfa,Öğleden Sonra
+H00790,51,K,Ordu,Öğleden Sonra
+H00791,18,K,Şırnak,Sabah
+H00792,42,K,Kayseri,Öğleden Sonra
+H00793,18,K,Kahramanmaraş,Sabah
+H00794,41,E,Hakkari,Sabah
+H00795,57,E,Şanlıurfa,Sabah
+H00796,67,E,Aksaray,Farketmez
+H00797,73,E,İstanbul,Sabah
+H00798,79,E,Afyonkarahisar,Sabah
+H00799,48,E,Adana,Farketmez
+H00800,59,K,Ordu,Öğleden Sonra
+H00801,39,E,Ankara,Sabah
+H00802,18,K,Mardin,Farketmez
+H00803,75,E,Konya,Farketmez
+H00804,18,E,İstanbul,Öğleden Sonra
+H00805,44,K,Malatya,Öğleden Sonra
+H00806,56,E,Kayseri,Sabah
+H00807,41,E,Bursa,Farketmez
+H00808,26,K,Isparta,Farketmez
+H00809,44,K,Aksaray,Farketmez
+H00810,39,E,Sinop,Farketmez
+H00811,70,K,Kars,Sabah
+H00812,52,E,Antalya,Farketmez
+H00813,61,E,Aydın,Sabah
+H00814,54,E,İstanbul,Öğleden Sonra
+H00815,54,E,Denizli,Sabah
+H00816,72,K,Ağrı,Öğleden Sonra
+H00817,42,E,İstanbul,Öğleden Sonra
+H00818,18,E,İstanbul,Sabah
+H00819,61,K,Aydın,Sabah
+H00820,21,K,Elazığ,Öğleden Sonra
+H00821,46,E,Balıkesir,Öğleden Sonra
+H00822,55,K,Malatya,Farketmez
+H00823,90,E,İzmir,Farketmez
+H00824,30,E,Konya,Öğleden Sonra
+H00825,57,E,Aydın,Sabah
+H00826,43,E,Bursa,Sabah
+H00827,29,E,Kayseri,Öğleden Sonra
+H00828,59,K,Ankara,Öğleden Sonra
+H00829,18,K,Ankara,Sabah
+H00830,33,E,Ankara,Farketmez
+H00831,33,K,Adana,Sabah
+H00832,33,E,Iğdır,Öğleden Sonra
+H00833,55,E,İstanbul,Farketmez
+H00834,35,E,Ankara,Farketmez
+H00835,35,E,Hatay,Öğleden Sonra
+H00836,58,K,Denizli,Öğleden Sonra
+H00837,44,K,Antalya,Farketmez
+H00838,79,K,Ankara,Öğleden Sonra
+H00839,53,K,İstanbul,Öğleden Sonra
+H00840,31,E,Batman,Farketmez
+H00841,60,K,İstanbul,Sabah
+H00842,33,E,Şanlıurfa,Farketmez
+H00843,69,K,Ankara,Öğleden Sonra
+H00844,52,K,Aksaray,Sabah
+H00845,77,K,Afyonkarahisar,Sabah
+H00846,42,E,Bursa,Farketmez
+H00847,61,E,Şanlıurfa,Sabah
+H00848,65,K,Mersin,Öğleden Sonra
+H00849,18,E,Şanlıurfa,Sabah
+H00850,36,E,Ankara,Sabah
+H00851,61,K,Van,Farketmez
+H00852,65,K,Muğla,Farketmez
+H00853,72,E,Mersin,Öğleden Sonra
+H00854,23,E,Afyonkarahisar,Öğleden Sonra
+H00855,28,E,Afyonkarahisar,Öğleden Sonra
+H00856,61,K,Amasya,Öğleden Sonra
+H00857,79,K,Gaziantep,Öğleden Sonra
+H00858,30,E,Diyarbakır,Öğleden Sonra
+H00859,63,K,Antalya,Farketmez
+H00860,27,E,Mardin,Öğleden Sonra
+H00861,45,K,Bingöl,Sabah
+H00862,65,E,Manisa,Farketmez
+H00863,68,K,Ankara,Farketmez
+H00864,24,E,Antalya,Farketmez
+H00865,50,K,Tokat,Sabah
+H00866,44,K,Çorum,Öğleden Sonra
+H00867,62,K,Diyarbakır,Öğleden Sonra
+H00868,52,E,İzmir,Sabah
+H00869,42,E,İzmir,Sabah
+H00870,36,E,İzmir,Öğleden Sonra
+H00871,29,E,Manisa,Farketmez
+H00872,74,K,Diyarbakır,Öğleden Sonra
+H00873,79,K,Sivas,Farketmez
+H00874,57,K,Kocaeli,Öğleden Sonra
+H00875,35,K,İstanbul,Sabah
+H00876,30,K,İzmir,Sabah
+H00877,51,E,Konya,Farketmez
+H00878,70,E,İstanbul,Öğleden Sonra
+H00879,58,K,İstanbul,Farketmez
+H00880,32,E,İstanbul,Sabah
+H00881,22,E,İstanbul,Farketmez
+H00882,45,E,Erzincan,Sabah
+H00883,32,E,Kars,Öğleden Sonra
+H00884,49,E,Kayseri,Farketmez
+H00885,44,K,Şanlıurfa,Farketmez
+H00886,56,E,Kayseri,Farketmez
+H00887,49,E,Düzce,Öğleden Sonra
+H00888,50,E,İstanbul,Farketmez
+H00889,73,K,Gaziantep,Farketmez
+H00890,53,K,Kocaeli,Farketmez
+H00891,55,E,İstanbul,Sabah
+H00892,18,K,Elazığ,Öğleden Sonra
+H00893,56,K,Zonguldak,Öğleden Sonra
+H00894,56,K,Bursa,Sabah
+H00895,46,E,Hatay,Farketmez
+H00896,32,E,İstanbul,Sabah
+H00897,18,K,İstanbul,Sabah
+H00898,53,K,Tekirdağ,Öğleden Sonra
+H00899,30,K,Antalya,Sabah
+H00900,44,E,İstanbul,Farketmez
+H00901,86,K,Eskişehir,Farketmez
+H00902,18,K,Muğla,Öğleden Sonra
+H00903,22,E,İzmir,Sabah
+H00904,90,E,Diyarbakır,Sabah
+H00905,38,K,Antalya,Öğleden Sonra
+H00906,42,E,İstanbul,Öğleden Sonra
+H00907,43,K,Malatya,Sabah
+H00908,50,E,Kahramanmaraş,Farketmez
+H00909,56,K,Bursa,Öğleden Sonra
+H00910,71,E,Antalya,Öğleden Sonra
+H00911,32,K,Sakarya,Öğleden Sonra
+H00912,47,E,İstanbul,Farketmez
+H00913,34,K,Gaziantep,Öğleden Sonra
+H00914,38,E,Manisa,Sabah
+H00915,83,E,Adana,Sabah
+H00916,35,K,Bursa,Sabah
+H00917,38,E,Konya,Sabah
+H00918,41,E,Tokat,Öğleden Sonra
+H00919,50,K,Kayseri,Farketmez
+H00920,23,K,Ağrı,Sabah
+H00921,33,E,İstanbul,Sabah
+H00922,55,K,Kocaeli,Farketmez
+H00923,65,K,Kayseri,Öğleden Sonra
+H00924,48,K,İstanbul,Sabah
+H00925,23,E,Ankara,Sabah
+H00926,45,E,Burdur,Sabah
+H00927,53,K,Hatay,Öğleden Sonra
+H00928,18,E,Aydın,Farketmez
+H00929,35,E,Gaziantep,Sabah
+H00930,47,K,Kocaeli,Sabah
+H00931,60,K,Aksaray,Farketmez
+H00932,25,K,Kütahya,Sabah
+H00933,67,E,Osmaniye,Öğleden Sonra
+H00934,33,E,İstanbul,Sabah
+H00935,60,E,Hatay,Farketmez
+H00936,18,E,İstanbul,Sabah
+H00937,71,K,Adana,Sabah
+H00938,63,K,Gaziantep,Öğleden Sonra
+H00939,60,K,Hatay,Öğleden Sonra
+H00940,43,K,Ankara,Öğleden Sonra
+H00941,60,E,Kocaeli,Öğleden Sonra
+H00942,44,E,Kayseri,Sabah
+H00943,67,K,Yalova,Sabah
+H00944,64,K,İstanbul,Farketmez
+H00945,25,E,Balıkesir,Öğleden Sonra
+H00946,49,E,İzmir,Farketmez
+H00947,67,K,İstanbul,Öğleden Sonra
+H00948,28,K,Trabzon,Öğleden Sonra
+H00949,60,E,Adana,Farketmez
+H00950,51,K,Iğdır,Farketmez
+H00951,61,K,İstanbul,Farketmez
+H00952,32,K,İstanbul,Farketmez
+H00953,40,K,Adana,Sabah
+H00954,32,E,Sinop,Sabah
+H00955,65,K,Gaziantep,Öğleden Sonra
+H00956,56,K,İstanbul,Farketmez
+H00957,36,K,Ankara,Öğleden Sonra
+H00958,33,E,Ankara,Öğleden Sonra
+H00959,39,E,Manisa,Sabah
+H00960,50,K,İstanbul,Sabah
+H00961,47,K,Muş,Farketmez
+H00962,47,E,Trabzon,Farketmez
+H00963,54,E,Hatay,Sabah
+H00964,71,K,Samsun,Öğleden Sonra
+H00965,25,E,Konya,Öğleden Sonra
+H00966,38,E,Ankara,Farketmez
+H00967,50,E,İstanbul,Öğleden Sonra
+H00968,62,K,Ağrı,Sabah
+H00969,18,E,Ankara,Farketmez
+H00970,49,K,Bingöl,Öğleden Sonra
+H00971,54,K,Konya,Sabah
+H00972,78,E,Ağrı,Farketmez
+H00973,59,E,İstanbul,Farketmez
+H00974,28,K,Batman,Sabah
+H00975,42,E,Samsun,Öğleden Sonra
+H00976,46,K,Kocaeli,Sabah
+H00977,46,E,Kayseri,Farketmez
+H00978,38,E,İstanbul,Öğleden Sonra
+H00979,27,K,Diyarbakır,Öğleden Sonra
+H00980,58,E,İstanbul,Sabah
+H00981,62,E,Samsun,Farketmez
+H00982,65,E,Konya,Farketmez
+H00983,39,E,Kocaeli,Farketmez
+H00984,39,K,Yalova,Farketmez
+H00985,58,E,Konya,Öğleden Sonra
+H00986,45,E,İstanbul,Farketmez
+H00987,41,E,Tokat,Öğleden Sonra
+H00988,22,K,İstanbul,Sabah
+H00989,43,K,Burdur,Sabah
+H00990,51,E,Kocaeli,Sabah
+H00991,61,E,Bursa,Farketmez
+H00992,25,K,Hatay,Öğleden Sonra
+H00993,74,K,Manisa,Farketmez
+H00994,68,E,Bursa,Farketmez
+H00995,41,E,Mersin,Farketmez
+H00996,71,E,Batman,Sabah
+H00997,60,E,Samsun,Farketmez
+H00998,48,E,Manisa,Farketmez
+H00999,46,K,Elazığ,Sabah
+H01000,36,K,Bingöl,Sabah
